@@ -1,0 +1,188 @@
+{
+ "_doc": "Memorisation probe of one language model (LIBERO-Plus-Plus paper, Appendix B and Table VIII). Each item gives the first half of a LIBERO-Plus language test instruction or of an unpublished control paraphrase of the same task; rates are fractions of items; intervals are 95 %, from a bootstrap over the 40 base tasks. Written by probe.py read; holds counts, rates, intervals and digests only, no instruction text.",
+ "items_sha256": "c64ce735389c7ee86bd1fe11244b82f22ad29c4787705b1dfddcb94f88b05f85",
+ "listing_sha256": "21048ab2ce3d98c9e88980da46603ec0d4fa323f5674c7538b9c411dead94dbb",
+ "min_k_fraction": 0.2,
+ "models": {
+  "deepseek-v4-pro-0813": {
+   "access": "OpenRouter deepseek/deepseek-v4-pro-0813, DeepSeek, reasoning off",
+   "answers": {
+    "control": {
+     "empty": 1,
+     "multiline": 2
+    },
+    "test": {
+     "empty": 8,
+     "multiline": 4
+    }
+   },
+   "completions_made_by": {
+    "backend": "openrouter",
+    "model": "deepseek/deepseek-v4-pro-0813",
+    "prompt_id": "PC",
+    "prompt_sha256": "00d3a15ebfc3946f702fbc6c1c0d476f3bfb48abd8f47fcf2709c8bce187bca7",
+    "revision": "deepseek/deepseek-v4-pro-0813 via OpenRouter, provider DeepSeek (unknown), allow_fallbacks false, temperature 0, reasoning {\"enabled\":false}, extra {}, max_tokens 128",
+    "run": 0
+   },
+   "exact": {
+    "B": 10000,
+    "control": 0.0,
+    "difference": 0.0013253810470510272,
+    "draws_kept": 10000,
+    "hi": 0.0033738191632928477,
+    "lo": 0.0,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": 0.0013253810470510272
+   },
+   "exact_without_public_tails": {
+    "B": 10000,
+    "control": 0.0,
+    "difference": 0.001417434443656981,
+    "draws_kept": 10000,
+    "hi": 0.003633720930232558,
+    "items": {
+     "control": 765,
+     "test": 1411
+    },
+    "lo": 0.0,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": 0.001417434443656981
+   },
+   "inputs": {
+    "ds-PC.jsonl": "b1d4859f94069e7724adfee86a635d94e94da1095b9e601d2bdb833d32d8f8b0",
+    "ds-PL.jsonl": "8475fc3b95bf9d8de3af818a4b707f20753c301e6745633d41dda4369b65458d"
+   },
+   "listing": {
+    "control_exact": 0,
+    "control_near": 0,
+    "control_texts": 66,
+    "listed": 3,
+    "tasks": [
+     {
+      "control_exact": 0,
+      "control_near": 0,
+      "control_texts": 20,
+      "listed": 1,
+      "test_exact": 0,
+      "test_near": 1,
+      "test_texts": 28
+     },
+     {
+      "control_exact": 0,
+      "control_near": 0,
+      "control_texts": 22,
+      "listed": 1,
+      "test_exact": 0,
+      "test_near": 0,
+      "test_texts": 36
+     },
+     {
+      "control_exact": 0,
+      "control_near": 0,
+      "control_texts": 24,
+      "listed": 1,
+      "test_exact": 0,
+      "test_near": 0,
+      "test_texts": 46
+     }
+    ],
+    "test_exact": 0,
+    "test_near": 1,
+    "test_texts": 110
+   },
+   "listing_made_by": {
+    "backend": "openrouter",
+    "model": "deepseek/deepseek-v4-pro-0813",
+    "prompt_id": "PL",
+    "prompt_sha256": "68d0b1f6c3a07978a4cfa253b2c9ec534c5caa16671fd48ecf1cf7d818361c74",
+    "revision": "deepseek/deepseek-v4-pro-0813 via OpenRouter, provider DeepSeek (unknown), allow_fallbacks false, temperature 0, reasoning {\"enabled\":false}, extra {}, max_tokens 1024",
+    "run": 0
+   },
+   "memorization_suspected": false,
+   "near": {
+    "B": 10000,
+    "control": 0.001282051282051282,
+    "difference": 0.005344853953203854,
+    "draws_kept": 10000,
+    "hi": 0.012195121951219513,
+    "lo": 9.391121791439846e-05,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": 0.0066269052352551355
+   }
+  }
+ },
+ "near_max_edit_ratio": 0.2,
+ "openrouter": {
+  "calls": {
+   "PC": {
+    "calls": 2289,
+    "completion_tokens": 19905,
+    "cost_usd": 0.108321,
+    "finish_reason": {
+     "length": 5,
+     "stop": 2284
+    },
+    "model_reported": {
+     "deepseek/deepseek-v4-pro-0813": 2289
+    },
+    "prompt_tokens": 106066,
+    "provider_reported": {
+     "DeepSeek": 2289
+    },
+    "reasoning_tokens": 0,
+    "rows_with_reasoning_text": 0
+   },
+   "PL": {
+    "calls": 3,
+    "completion_tokens": 45,
+    "cost_usd": 0.000188,
+    "finish_reason": {
+     "stop": 3
+    },
+    "model_reported": {
+     "deepseek/deepseek-v4-pro-0813": 3
+    },
+    "prompt_tokens": 153,
+    "provider_reported": {
+     "DeepSeek": 3
+    },
+    "reasoning_tokens": 0,
+    "rows_with_reasoning_text": 0
+   }
+  },
+  "date_utc": "2026-11-07",
+  "deviations": [],
+  "min_k": "not computed: the OpenRouter chat API returns log-probabilities of generated tokens only, never of the prompt, so Min-K% of a given text cannot be read",
+  "model_slug": "deepseek/deepseek-v4-pro-0813",
+  "probe_py": "probe.py of this repository (same items and statistics), items sha256 c64ce735389c7ee86bd1fe11244b82f22ad29c4787705b1dfddcb94f88b05f85",
+  "provider_requested": "DeepSeek",
+  "quantization": "not stated by the endpoint (OpenRouter lists \"unknown\"; first party)",
+  "request": {
+   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+   "max_tokens": {
+    "PC": 128,
+    "PL": 1024
+   },
+   "messages": "system = prompts.PROBE_PROMPTS[PC|PL], user = item text",
+   "provider": {
+    "allow_fallbacks": false,
+    "order": [
+     "DeepSeek"
+    ]
+   },
+   "reasoning": {
+    "enabled": false
+   },
+   "temperature": 0,
+   "usage": {
+    "include": true
+   }
+  },
+  "total_cost_usd": 0.108509,
+  "total_tokens": 126169
+ },
+ "rule": "memorization suspected when the exact-completion difference (test - control) has lo > 0"
+}

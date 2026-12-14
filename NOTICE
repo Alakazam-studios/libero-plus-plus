@@ -1,0 +1,51 @@
+LIBERO-Plus-Plus
+Copyright 2026 Alakazam
+
+This repository holds the LIBERO-Plus-Plus test set and its generator, the training data, the instruction rewriter,
+the memorisation probe and the per-case results of the paper "LIBERO-Plus-Plus: A supplemental test set for
+LIBERO-Plus". Unless a file or this notice says otherwise, its contents are licensed under the Apache License,
+Version 2.0 (see LICENSE).
+
+Third-party works that this repository uses, refers to or derives from:
+
+- LIBERO-Plus (Fei et al., CVPR 2026): code https://github.com/sylvestf/LIBERO-plus at commit 4976dc30, assets
+  https://huggingface.co/datasets/Sylvest/LIBERO-plus at revision dd2bd61b. Neither the repository nor the dataset
+  card states a licence, and the questions about its terms in issues #68 and #75
+  (https://github.com/sylvestf/LIBERO-plus/issues/75) had no answer when this repository was released. We
+  redistribute no LIBERO-Plus code or assets: to run a case you need your own copy, fetched from its source at the
+  pins above. Case names, factors and levels in this repository identify the benchmark's cases. Text taken from
+  LIBERO-Plus (its test instructions, and the authors' unused rewordings that 236 LIBERO-Plus-Plus language cases
+  use) belongs to the LIBERO-Plus authors and is not covered by our Apache-2.0 grant. The rewrites in rewriter/ of the
+  LIBERO-Plus language cases are derived from its language test instructions.
+- LIBERO (Liu et al., NeurIPS 2023, https://github.com/Lifelong-Robot-Learning/LIBERO): code under the MIT License,
+  demonstrations under Apache-2.0 on their dataset card. The rewriter's vocabulary is a word list of its 40 training
+  instructions.
+- openpi (Physical Intelligence, Apache-2.0) and the public pi05_libero checkpoint: π0.5-Foursquare is that checkpoint
+  fine-tuned by us. Neither is included here.
+- π0.5-Foursquare weights: not in this repository. They are a Model Derivative of Gemma (π0.5 is built on
+  PaliGemma) and are released separately under the Gemma Terms of Use at
+  https://huggingface.co/alakazamworld/pi05-foursquare. Gemma is provided under and subject to the Gemma
+  Terms of Use found at ai.google.dev/gemma/terms
+- OpenVLA-OFT+ (the LIBERO-Plus authors' OpenVLA-OFT checkpoint; Kim et al., RSS 2025): results/ holds per-case
+  scores of the checkpoint and of our continued training of it. No OpenVLA-OFT+ weights are included.
+- VLADrop (https://huggingface.co/s1ghhh/VLADrop_pi05_LIBERO-Plus_Baseline, Apache-2.0 on its model card): results/
+  holds its per-case scores. No weights are included.
+- GPT-6 Astra (OpenAI), used through OpenAI (ChatGPT), default settings: the rewriter of π0.5-Foursquare. The
+  tables rewriter/table-gpt6-astra-*.json hold its outputs. The model is not included.
+- Qwen3.8-2.4T-A95B (Qwen Team, Qwen3.8-Max License, https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B): the open-weight
+  rewriter. The tables rewriter/table-qwen38-*.json hold its outputs. No weights are included.
+- Qwen3.5-9B (Qwen Team, Apache-2.0 on its model card, revision c2022362): a second open-weight rewriter. The table
+  rewriter/table-qwen35-9b-libero-plus.json holds its outputs. No weights are included.
+- DeepSeek-V4-Pro (DeepSeek-AI, deepseek/deepseek-v4-pro-0813 through OpenRouter): wrote 1,297 of the 1,533
+  LIBERO-Plus-Plus language instructions. No weights are included.
+- Qwen3.8-27B and the models above: probe/results/ holds their memorisation-probe summaries (counts and rates only).
+
+FLUX-3 Action (Black Forest Labs, black-forest-labs/flux-3-action-base at revision 62878e29, FLUX Kommunity License
+v1.0):
+
+- We fine-tuned and evaluated FLUX-3 Action strictly for non-commercial research.
+- No FLUX-3 Action weights, fine-tunes or model outputs are distributed in this repository.
+- results/ keeps the per-case pass/fail scores of our two FLUX-3 Action fine-tunes (the files whose names start with
+  flux3-). Under Section 4.b of the FLUX Kommunity License v1.0, these per-case scores may not be used to train or
+  improve any AI model.
+- Black Forest Labs does not endorse this work.

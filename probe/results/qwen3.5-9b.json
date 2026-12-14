@@ -1,0 +1,131 @@
+{
+ "_doc": "Memorisation probe of one language model (LIBERO-Plus-Plus paper, Appendix B and Table VIII). Each item gives the first half of a LIBERO-Plus language test instruction or of an unpublished control paraphrase of the same task; rates are fractions of items; intervals are 95 %, from a bootstrap over the 40 base tasks. Written by probe.py read; holds counts, rates, intervals and digests only, no instruction text.",
+ "items_sha256": "c64ce735389c7ee86bd1fe11244b82f22ad29c4787705b1dfddcb94f88b05f85",
+ "listing_sha256": "21048ab2ce3d98c9e88980da46603ec0d4fa323f5674c7538b9c411dead94dbb",
+ "min_k_fraction": 0.2,
+ "models": {
+  "qwen3.5-9b": {
+   "access": "local weights, revision c2022362",
+   "answers": {
+    "control": {
+     "empty": 5,
+     "multiline": 0
+    },
+    "test": {
+     "empty": 2,
+     "multiline": 0
+    }
+   },
+   "completions_made_by": {
+    "backend": "qwen",
+    "model": "Qwen/Qwen3.5-9B",
+    "prompt_id": "PC",
+    "prompt_sha256": "00d3a15ebfc3946f702fbc6c1c0d476f3bfb48abd8f47fcf2709c8bce187bca7",
+    "revision": "Qwen/Qwen3.5-9B@c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "run": 0
+   },
+   "exact": {
+    "B": 10000,
+    "control": 0.0,
+    "difference": 0.0006626905235255136,
+    "draws_kept": 10000,
+    "hi": 0.0020804438280166435,
+    "lo": 0.0,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": 0.0006626905235255136
+   },
+   "exact_without_public_tails": {
+    "B": 10000,
+    "control": 0.0,
+    "difference": 0.0007087172218284905,
+    "draws_kept": 10000,
+    "hi": 0.0022488755622188904,
+    "items": {
+     "control": 765,
+     "test": 1411
+    },
+    "lo": 0.0,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": 0.0007087172218284905
+   },
+   "inputs": {
+    "qwen-PC.jsonl": "35f18fbc2b750d401aecc1ee690d0832b9ec443e18ed4a8d2854f27db04374b6",
+    "qwen-PL.jsonl": "360ae783b166685c792a0c61d82a8697e97dad8efacde25885dad59e2b89af19",
+    "qwen-minks.jsonl": "c063a63b8bb9509d04ea45cbbccaa895c7c287d455e61ed8d4c2726a7ba90fc2"
+   },
+   "listing": {
+    "control_exact": 0,
+    "control_near": 0,
+    "control_texts": 66,
+    "listed": 3,
+    "tasks": [
+     {
+      "control_exact": 0,
+      "control_near": 0,
+      "control_texts": 20,
+      "listed": 1,
+      "test_exact": 0,
+      "test_near": 1,
+      "test_texts": 28
+     },
+     {
+      "control_exact": 0,
+      "control_near": 0,
+      "control_texts": 22,
+      "listed": 1,
+      "test_exact": 0,
+      "test_near": 0,
+      "test_texts": 36
+     },
+     {
+      "control_exact": 0,
+      "control_near": 0,
+      "control_texts": 24,
+      "listed": 1,
+      "test_exact": 0,
+      "test_near": 0,
+      "test_texts": 46
+     }
+    ],
+    "test_exact": 0,
+    "test_near": 1,
+    "test_texts": 110
+   },
+   "listing_made_by": {
+    "backend": "qwen",
+    "model": "Qwen/Qwen3.5-9B",
+    "prompt_id": "PL",
+    "prompt_sha256": "68d0b1f6c3a07978a4cfa253b2c9ec534c5caa16671fd48ecf1cf7d818361c74",
+    "revision": "Qwen/Qwen3.5-9B@c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "run": 0
+   },
+   "memorization_suspected": false,
+   "min_k": {
+    "B": 10000,
+    "control": -9.826416021765958,
+    "difference": -0.1377491939440052,
+    "draws_kept": 10000,
+    "hi": 0.03189917241507523,
+    "lo": -0.3150964669115641,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": -9.964165215709956
+   },
+   "near": {
+    "B": 10000,
+    "control": 0.001282051282051282,
+    "difference": 0.0007060202885252585,
+    "draws_kept": 10000,
+    "hi": 0.0031847133757961785,
+    "lo": -0.001338071548585485,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": 0.0019880715705765406
+   }
+  }
+ },
+ "near_max_edit_ratio": 0.2,
+ "rule": "memorization suspected when the exact-completion difference (test - control) has lo > 0"
+}

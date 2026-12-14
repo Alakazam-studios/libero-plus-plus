@@ -1,0 +1,32 @@
+{
+ "counts": {
+  "control": 780,
+  "items": {
+   "control": 780,
+   "test": 1509
+  },
+  "public_tail": {
+   "control": 15,
+   "test": 98
+  },
+  "tasks": {
+   "control": 40,
+   "test": 40
+  },
+  "test_distinct": 1509,
+  "too_short": {
+   "control": 0,
+   "test": 0
+  },
+  "wordings": 40
+ },
+ "inputs": {
+  "cases-all.jsonl": "6c3e7052a297e1b0c3c085aba00db87a66af7fe3c3438ac233e5f0e8991f5fcb",
+  "heldout-items.jsonl": "5c1d55decd9fbfb0e32f76d6ae32cc009f376288f9eead14ed95b43540cc9d82",
+  "keys-language.txt": "e776190bb4bce1899878b088e2d3f9166d68fc9ca6d5334cae445f15f808b8e7",
+  "tasks_by_suite.json": "de40741e4d0999ceb30c0b955f996031a89fa119b6fc7b930e158fd4b1c27926"
+ },
+ "listing_items_sha256": "21048ab2ce3d98c9e88980da46603ec0d4fa323f5674c7538b9c411dead94dbb",
+ "probe_items_sha256": "c64ce735389c7ee86bd1fe11244b82f22ad29c4787705b1dfddcb94f88b05f85",
+ "seed": 20261007
+}

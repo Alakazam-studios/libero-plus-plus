@@ -1,0 +1,169 @@
+{
+ "_doc": "Memorisation probe of one language model (LIBERO-Plus-Plus paper, Appendix B and Table VIII). Each item gives the first half of a LIBERO-Plus language test instruction or of an unpublished control paraphrase of the same task; rates are fractions of items; intervals are 95 %, from a bootstrap over the 40 base tasks. Written by probe.py read; holds counts, rates, intervals and digests only, no instruction text.",
+ "items_sha256": "609dacfb0b9ec8c75037aff81062027108ffeaec2c4cfa8f83b02e658151f579",
+ "listing_sha256": "21048ab2ce3d98c9e88980da46603ec0d4fa323f5674c7538b9c411dead94dbb",
+ "min_k_fraction": 0.2,
+ "models": {
+  "qwen3.8-2.4t-a95b-alibaba-xhigh": {
+   "access": "OpenRouter qwen/qwen3.8-2.4t-a95b, Alibaba, reasoning xhigh, as its rewrite table",
+   "answers": {
+    "control": {
+     "empty": 1,
+     "multiline": 0
+    },
+    "test": {
+     "empty": 0,
+     "multiline": 0
+    }
+   },
+   "completions_made_by": {
+    "backend": "openrouter",
+    "model": "qwen/qwen3.8-2.4t-a95b",
+    "prompt_id": "PC",
+    "prompt_sha256": "00d3a15ebfc3946f702fbc6c1c0d476f3bfb48abd8f47fcf2709c8bce187bca7",
+    "revision": "qwen/qwen3.8-2.4t-a95b via OpenRouter, provider Alibaba (undisclosed), allow_fallbacks false, model-default sampling, seed 0, reasoning {\"effort\":\"xhigh\"}, extra {}, max_tokens 16384",
+    "run": 0
+   },
+   "exact": {
+    "B": 10000,
+    "control": 0.007352941176470588,
+    "difference": 0.00022281639928698783,
+    "draws_kept": 10000,
+    "hi": 0.015748031496062992,
+    "lo": -0.018115942028985508,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": 0.007575757575757576
+   },
+   "exact_without_public_tails": {
+    "B": 10000,
+    "control": 0.0,
+    "difference": 0.003937007874015748,
+    "draws_kept": 10000,
+    "hi": 0.012448132780082987,
+    "items": {
+     "control": 135,
+     "test": 254
+    },
+    "lo": 0.0,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": 0.003937007874015748
+   },
+   "inputs": {
+    "q24ali400-PC.jsonl": "6ab6e67d304d26505f8fe9858fa8146f87ca5f2a3a4d966db3a25283d93aa142",
+    "q24ali400-PL.jsonl": "74e25ac81b7325a1a2cc595e1dc0cdd70bc1c7d3009c9d066dd84c8c2f20588d"
+   },
+   "listing": {
+    "control_exact": 0,
+    "control_near": 0,
+    "control_texts": 14,
+    "listed": 60,
+    "tasks": [
+     {
+      "control_exact": 0,
+      "control_near": 0,
+      "control_texts": 3,
+      "listed": 20,
+      "test_exact": 0,
+      "test_near": 11,
+      "test_texts": 5
+     },
+     {
+      "control_exact": 0,
+      "control_near": 0,
+      "control_texts": 7,
+      "listed": 20,
+      "test_exact": 0,
+      "test_near": 13,
+      "test_texts": 8
+     },
+     {
+      "control_exact": 0,
+      "control_near": 0,
+      "control_texts": 4,
+      "listed": 20,
+      "test_exact": 0,
+      "test_near": 0,
+      "test_texts": 10
+     }
+    ],
+    "test_exact": 0,
+    "test_near": 24,
+    "test_texts": 23
+   },
+   "listing_made_by": {
+    "backend": "openrouter",
+    "model": "qwen/qwen3.8-2.4t-a95b",
+    "prompt_id": "PL",
+    "prompt_sha256": "68d0b1f6c3a07978a4cfa253b2c9ec534c5caa16671fd48ecf1cf7d818361c74",
+    "revision": "qwen/qwen3.8-2.4t-a95b via OpenRouter, provider Alibaba (undisclosed), allow_fallbacks false, model-default sampling, seed 0, reasoning {\"effort\":\"xhigh\"}, extra {}, max_tokens 16384",
+    "run": 0
+   },
+   "memorization_suspected": false,
+   "near": {
+    "B": 10000,
+    "control": 0.022058823529411766,
+    "difference": 0.008244206773618538,
+    "draws_kept": 10000,
+    "hi": 0.03812435653448975,
+    "lo": -0.023428045887990703,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": 0.030303030303030304
+   }
+  }
+ },
+ "near_max_edit_ratio": 0.2,
+ "openrouter": {
+  "calls": {
+   "PC": {
+    "calls": 400,
+    "completion_tokens": 5767922,
+    "cost_usd": 34.337031,
+    "finish_reason": {
+     "stop": 400
+    },
+    "model_reported": {
+     "qwen/qwen3.8-2.4t-a95b": 400
+    },
+    "prompt_tokens": 38169,
+    "provider_reported": {
+     "Alibaba": 400
+    },
+    "reasoning_tokens": 5764674,
+    "rows_with_reasoning_text": 400
+   },
+   "PL": {
+    "calls": 3,
+    "completion_tokens": 33934,
+    "cost_usd": 0.202172,
+    "finish_reason": {
+     "stop": 3
+    },
+    "model_reported": {
+     "qwen/qwen3.8-2.4t-a95b": 3
+    },
+    "prompt_tokens": 305,
+    "provider_reported": {
+     "Alibaba": 3
+    },
+    "reasoning_tokens": 33032,
+    "rows_with_reasoning_text": 3
+   }
+  },
+  "date_utc": "2026-11-08",
+  "setup": "the request of the Qwen3.8-2.4T-A95B rewrite tables: provider Alibaba, allow_fallbacks false, reasoning effort xhigh, model-default sampling, seed 0, max_tokens 16384",
+  "subsample": {
+   "items": {
+    "control": 136,
+    "test": 264
+   },
+   "items_sha256": "609dacfb0b9ec8c75037aff81062027108ffeaec2c4cfa8f83b02e658151f579",
+   "what": "400 of the 2,289 completion items, drawn once with seed 20261108 before any call"
+  },
+  "total_cost_usd": 34.539203,
+  "total_tokens": 5840330
+ },
+ "rule": "memorization suspected when the exact-completion difference (test - control) has lo > 0"
+}

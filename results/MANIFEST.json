@@ -1,0 +1,540 @@
+{
+ "what": "Per-case outcomes of every evaluation pass the LIBERO-Plus-Plus paper reports: one row per case, one trial per case. LIBERO-Plus files hold its 10,030 test cases; LIBERO-Plus-Plus files hold its 10,000 cases.",
+ "fields": {
+  "case_id": "suite/name of the case",
+  "suite": "LIBERO suite: libero_spatial, libero_object, libero_goal or libero_10",
+  "task": "suite/name of the LIBERO task the case perturbs (40 tasks, the same in both sets)",
+  "axis": "perturbation factor of the case: Camera Viewpoints, Robot Initial States, Language Instructions, Light Conditions, Background Textures, Sensor Noise or Objects Layout",
+  "level": "LIBERO-Plus difficulty level (1 to 5); null for the 121 LIBERO-Plus cases the authors left unlabelled and for every LIBERO-Plus-Plus case (that set has no levels)",
+  "success": "true when the episode reached the task's success predicate within the suite's step limit",
+  "steps": "simulator steps of the episode, the 10 settle steps excluded"
+ },
+ "entry_fields": {
+  "harness": "our harness: the evaluation protocol named by protocol_id (protocols/README.md). AllenAI vla-evaluation-harness: the leaderboard harness at the commit in protocol_id (protocols/allenai-vla-eval.md)",
+  "seed": "our harness: the pass index k of the per-case seed layout (two passes of one model differ only in k). AllenAI harness: its environment seed",
+  "weights_sha256": "sha256 of the policy weights as the pass's own record gives it. null for the AllenAI passes: they served a serving export of the pi0.5-Foursquare weights that its our-harness passes name",
+  "seven_axis_pct": "unweighted mean of the 7 factor success rates, in % of each factor's cases, rounded to 2 decimals as the paper prints it (recompute.py prints every rate from the rows)",
+  "total_pct": "case-weighted success rate, in % of all cases, rounded to 2 decimals",
+  "rows_sha256_uncompressed": "sha256 of the decompressed file",
+  "file_sha256": "sha256 of the .jsonl.gz file (deterministic gzip, mtime 0)",
+  "paper_tables": "tables of the paper whose numbers this file reproduces"
+ },
+ "pooled": [
+  {
+   "name": "pi0.5-Foursquare on LIBERO-Plus, two passes pooled",
+   "benchmark": "LIBERO-Plus",
+   "files": [
+    "pi05-foursquare-gpt-pass0-lp.jsonl.gz",
+    "pi05-foursquare-gpt-pass1-lp.jsonl.gz"
+   ],
+   "paper_tables": [
+    "Table Vb",
+    "Table X"
+   ]
+  },
+  {
+   "name": "Base pi0.5 on LIBERO-Plus-Plus, two passes pooled",
+   "benchmark": "LIBERO-Plus-Plus",
+   "files": [
+    "pi05-base-pass0-lpp.jsonl.gz",
+    "pi05-base-pass1-lpp.jsonl.gz"
+   ],
+   "paper_tables": [
+    "Table I",
+    "Table Va",
+    "Table X"
+   ]
+  }
+ ],
+ "notices": {
+  "flux3": "flux3-lp-data-only-lp.jsonl.gz and flux3-data-lp.jsonl.gz are results of fine-tunes of FLUX-3 Action (black-forest-labs/flux-3-action-base), licensed under the FLUX Kommunity License v1.0, fine-tuned and evaluated for non-commercial research only. Under its section 4.b, results of the FLUX Model or of a Derivative may not be used to improve any other artificial intelligence model that performs a function similar to a FLUX Model or Derivative."
+ },
+ "files": [
+  {
+   "file": "pi05-base-lp.jsonl.gz",
+   "benchmark": "LIBERO-Plus",
+   "cases": 10030,
+   "model": "Base pi0.5",
+   "harness": "our harness",
+   "protocol_id": "ee3f0803c23b1ab86ab8f8e76e6e582d6a37d7d1bd8a42eb4524e2a66ef7210e",
+   "seed": 0,
+   "weights_sha256": "8a240bac16cdc5c34168159bee284a40f9cf774bf01bbd0c406d87c43c4bce0b",
+   "seven_axis_pct": 85.71,
+   "total_pct": 84.72,
+   "rows_sha256_uncompressed": "15d7e0fcf2fafa0f350cb04619f395ae583e13b8eb712cdeb23213292b39716a",
+   "file_sha256": "e030a35f1117fe112912174c3adad754807b0eab5ede6f1f86d7129dd8500be2",
+   "paper_tables": [
+    "Table I",
+    "Table IV",
+    "Table Va",
+    "Table X"
+   ]
+  },
+  {
+   "file": "pi05-base-gpt-lp.jsonl.gz",
+   "benchmark": "LIBERO-Plus",
+   "cases": 10030,
+   "model": "Base pi0.5 with the GPT-6 Astra rewriter",
+   "harness": "our harness",
+   "protocol_id": "ee3f0803c23b1ab86ab8f8e76e6e582d6a37d7d1bd8a42eb4524e2a66ef7210e",
+   "seed": 0,
+   "weights_sha256": "8a240bac16cdc5c34168159bee284a40f9cf774bf01bbd0c406d87c43c4bce0b",
+   "seven_axis_pct": 88.23,
+   "total_pct": 87.54,
+   "rows_sha256_uncompressed": "592a9386e3ecdf43c9c57bcb7eb992ef8422b0cf30fa3b40e17c315fc3502638",
+   "file_sha256": "a3053aa65e21cc00c94db366cb13ab070c2aee591da69c69fb58e43882a64a8d",
+   "paper_tables": []
+  },
+  {
+   "file": "pi05-lp-data-only-lp.jsonl.gz",
+   "benchmark": "LIBERO-Plus",
+   "cases": 10030,
+   "model": "pi0.5, LIBERO-Plus training data only",
+   "harness": "our harness",
+   "protocol_id": "ee3f0803c23b1ab86ab8f8e76e6e582d6a37d7d1bd8a42eb4524e2a66ef7210e",
+   "seed": 0,
+   "weights_sha256": "fe1b2249f3b4d8e2b87adcdc07163c64cce7eb702441a4063a4a5f08098064f3",
+   "seven_axis_pct": 87.95,
+   "total_pct": 87.23,
+   "rows_sha256_uncompressed": "1a06a301a3a15c93d37a0f3cdc20cef1543a057eb370cf59d14b19e26497a38b",
+   "file_sha256": "c7e7b8275bcff88c074e8dcd236640960144e3ecc3dd17dcc31635c4170b39bf",
+   "paper_tables": [
+    "Table IV"
+   ]
+  },
+  {
+   "file": "pi05-foursquare-gpt-pass0-lp.jsonl.gz",
+   "benchmark": "LIBERO-Plus",
+   "cases": 10030,
+   "model": "pi0.5-Foursquare",
+   "harness": "our harness",
+   "protocol_id": "ee3f0803c23b1ab86ab8f8e76e6e582d6a37d7d1bd8a42eb4524e2a66ef7210e",
+   "seed": 0,
+   "weights_sha256": "6ac6926ecea3350f0dbabdee6f4041a766123d2039770383c00c3172e9d2d8cb",
+   "seven_axis_pct": 93.51,
+   "total_pct": 93.29,
+   "rows_sha256_uncompressed": "06df6727ec141392132ee7fa80934c7bff07265527edc9d0351136e1720de664",
+   "file_sha256": "c84d7f49eb42210281d710d8de1a1daf491cd8b026f14c79fd6009992881289f",
+   "paper_tables": [
+    "Table IV",
+    "Table Vb",
+    "Table VII",
+    "Table X"
+   ]
+  },
+  {
+   "file": "pi05-foursquare-gpt-pass1-lp.jsonl.gz",
+   "benchmark": "LIBERO-Plus",
+   "cases": 10030,
+   "model": "pi0.5-Foursquare",
+   "harness": "our harness",
+   "protocol_id": "ee3f0803c23b1ab86ab8f8e76e6e582d6a37d7d1bd8a42eb4524e2a66ef7210e",
+   "seed": 1,
+   "weights_sha256": "6ac6926ecea3350f0dbabdee6f4041a766123d2039770383c00c3172e9d2d8cb",
+   "seven_axis_pct": 93.33,
+   "total_pct": 93.1,
+   "rows_sha256_uncompressed": "5d2cfbc63ede4a527eed2594fedea5469d87c2a46c3c82fc397c236c2558acb6",
+   "file_sha256": "d39f933aa0fdf21c2f1fede133a7ad8ca32c9019cdbdc9ca447a16ca4572f171",
+   "paper_tables": [
+    "Table IV",
+    "Table Vb",
+    "Table VII",
+    "Table X"
+   ]
+  },
+  {
+   "file": "pi05-foursquare-gpt-allenai-s7-lp.jsonl.gz",
+   "benchmark": "LIBERO-Plus",
+   "cases": 10030,
+   "model": "pi0.5-Foursquare",
+   "harness": "AllenAI vla-evaluation-harness",
+   "protocol_id": "vla-eval@6cc3e1bd9fc4bed26fb0a3aabd342c5fed11ca09",
+   "seed": 7,
+   "weights_sha256": null,
+   "seven_axis_pct": 93.29,
+   "total_pct": 93.02,
+   "rows_sha256_uncompressed": "7f549fecbe041b3fa0abb4e255cd38de5f8f42751f2f39fa276797a2bb618478",
+   "file_sha256": "d77b1e40b104d1f73004eaf9b6720019265f41a9cc178c6ac73db3121c9d20d1",
+   "paper_tables": [
+    "Table IV",
+    "Table VII"
+   ]
+  },
+  {
+   "file": "pi05-foursquare-gpt-allenai-s8-lp.jsonl.gz",
+   "benchmark": "LIBERO-Plus",
+   "cases": 10030,
+   "model": "pi0.5-Foursquare",
+   "harness": "AllenAI vla-evaluation-harness",
+   "protocol_id": "vla-eval@6cc3e1bd9fc4bed26fb0a3aabd342c5fed11ca09",
+   "seed": 8,
+   "weights_sha256": null,
+   "seven_axis_pct": 93.07,
+   "total_pct": 92.76,
+   "rows_sha256_uncompressed": "d6acdac4b72489a34f5165e69da3225cc7638aed624a1a9bf8575809815126c9",
+   "file_sha256": "d046ccae86ca2c126dd6f1a986ee87c877fecd2eff6be873be7b820d2d4ff825",
+   "paper_tables": [
+    "Table IV",
+    "Table VII"
+   ]
+  },
+  {
+   "file": "pi05-foursquare-qwen38-lp.jsonl.gz",
+   "benchmark": "LIBERO-Plus",
+   "cases": 10030,
+   "model": "pi0.5-Foursquare, Qwen rewriter",
+   "harness": "our harness",
+   "protocol_id": "ee3f0803c23b1ab86ab8f8e76e6e582d6a37d7d1bd8a42eb4524e2a66ef7210e",
+   "seed": 0,
+   "weights_sha256": "6ac6926ecea3350f0dbabdee6f4041a766123d2039770383c00c3172e9d2d8cb",
+   "seven_axis_pct": 93.37,
+   "total_pct": 93.18,
+   "rows_sha256_uncompressed": "4bb73e9674754bb0b047a4f3d9b65d348d0d06dd9f1adf0f3ebc62bb42afbf51",
+   "file_sha256": "64d19b77fc6b1ec5c9ba2fd6d642dae81e807e6cf857abfbe18db0c3300f90ee",
+   "paper_tables": [
+    "Table IV",
+    "Table VII"
+   ]
+  },
+  {
+   "file": "pi05-foursquare-qwen38-allenai-s7-lp.jsonl.gz",
+   "benchmark": "LIBERO-Plus",
+   "cases": 10030,
+   "model": "pi0.5-Foursquare, Qwen rewriter",
+   "harness": "AllenAI vla-evaluation-harness",
+   "protocol_id": "vla-eval@6cc3e1bd9fc4bed26fb0a3aabd342c5fed11ca09",
+   "seed": 7,
+   "weights_sha256": null,
+   "seven_axis_pct": 93.17,
+   "total_pct": 92.86,
+   "rows_sha256_uncompressed": "a8b4b17e304ceceeced96842d8503503656327fe62582d465c59d216f9ffff36",
+   "file_sha256": "8c2a452c9dbaf55ad43ad440a4cf27798b7255a5a3bb62e1088a012f3dbc258b",
+   "paper_tables": [
+    "Table IV",
+    "Table VII"
+   ]
+  },
+  {
+   "file": "pi05-foursquare-qwen38-allenai-s8-lp.jsonl.gz",
+   "benchmark": "LIBERO-Plus",
+   "cases": 10030,
+   "model": "pi0.5-Foursquare, Qwen rewriter",
+   "harness": "AllenAI vla-evaluation-harness",
+   "protocol_id": "vla-eval@6cc3e1bd9fc4bed26fb0a3aabd342c5fed11ca09",
+   "seed": 8,
+   "weights_sha256": null,
+   "seven_axis_pct": 93.21,
+   "total_pct": 92.89,
+   "rows_sha256_uncompressed": "e9e1695e917a06ab3143554ab6cf8fca1fd826858cef29307ddbb5d8e4897d41",
+   "file_sha256": "23e24679f508e165411d7c270e43a70115e84259a1534cba07bed737aed3f3d7",
+   "paper_tables": [
+    "Table IV",
+    "Table VII"
+   ]
+  },
+  {
+   "file": "pi05-foursquare-qwen35-9b-lp.jsonl.gz",
+   "benchmark": "LIBERO-Plus",
+   "cases": 10030,
+   "model": "pi0.5-Foursquare, Qwen3.5-9B rewriter",
+   "harness": "our harness",
+   "protocol_id": "ee3f0803c23b1ab86ab8f8e76e6e582d6a37d7d1bd8a42eb4524e2a66ef7210e",
+   "seed": 0,
+   "weights_sha256": "6ac6926ecea3350f0dbabdee6f4041a766123d2039770383c00c3172e9d2d8cb",
+   "seven_axis_pct": 92.91,
+   "total_pct": 92.67,
+   "rows_sha256_uncompressed": "b9d4d30bcb302814ef5e5645e61e5131233d2599471d269c3b67c5ece8d139dd",
+   "file_sha256": "c10b18a16faff2f4b319d6cceb9cde845ebd866b1fd860fcb9a2a7b29ee8d279",
+   "paper_tables": [
+    "Table VII"
+   ]
+  },
+  {
+   "file": "vladrop-lp.jsonl.gz",
+   "benchmark": "LIBERO-Plus",
+   "cases": 10030,
+   "model": "VLADrop",
+   "harness": "our harness",
+   "protocol_id": "ee3f0803c23b1ab86ab8f8e76e6e582d6a37d7d1bd8a42eb4524e2a66ef7210e",
+   "seed": 0,
+   "weights_sha256": "dcb29bf111623f6add545694943b274cf29c5f4b2dbba3b545b0f3f6b39263f4",
+   "seven_axis_pct": 82.56,
+   "total_pct": 81.69,
+   "rows_sha256_uncompressed": "be06a60294a545686fe39290f178658b1bc71d94ec0764fa59a87f963994c1eb",
+   "file_sha256": "05358d2b2df9d34b9088c26470156bd03ae7e694c426622c2ccd42106eaaa134",
+   "paper_tables": [
+    "Table IV",
+    "Table Va"
+   ]
+  },
+  {
+   "file": "openvla-oft-base-lp.jsonl.gz",
+   "benchmark": "LIBERO-Plus",
+   "cases": 10030,
+   "model": "OpenVLA-OFT+",
+   "harness": "our harness",
+   "protocol_id": "089c08c627416d597a6233ac2602edf2049f06b4effa70afbef732ade57cd240",
+   "seed": 0,
+   "weights_sha256": "78d028a438a099d00c58391ccc204a29adabd213d32eae629563bcebcede171e",
+   "seven_axis_pct": 81.07,
+   "total_pct": 79.82,
+   "rows_sha256_uncompressed": "1034bea0b8a7e5e1f601e53c54b8787177fb9c82b69f8e57551dba844be19803",
+   "file_sha256": "3432969b261932e105ee77acd9b08189e71138de615e942c47a4b3cce3497421",
+   "paper_tables": [
+    "Table IV",
+    "Table Va"
+   ]
+  },
+  {
+   "file": "openvla-oft-data-rewriter-lp.jsonl.gz",
+   "benchmark": "LIBERO-Plus",
+   "cases": 10030,
+   "model": "OpenVLA-OFT+ + data + rewriter",
+   "harness": "our harness",
+   "protocol_id": "089c08c627416d597a6233ac2602edf2049f06b4effa70afbef732ade57cd240",
+   "seed": 0,
+   "weights_sha256": "8581198f9351ccacaf9f3e907ed8eb56c2fc3eb5a5abbbe120278d008cabf796",
+   "seven_axis_pct": 88.31,
+   "total_pct": 88.22,
+   "rows_sha256_uncompressed": "5a09ebafe2cbf97fe758f80bf400d255b45c77cdfa0ae89e4e7c49d61af68cbf",
+   "file_sha256": "5e731c28020e38a8b5fc6c100ae738af3cc09d1d630fbc04be4ce60a55a16826",
+   "paper_tables": [
+    "Table IV",
+    "Table Vb"
+   ]
+  },
+  {
+   "file": "flux3-lp-data-only-lp.jsonl.gz",
+   "benchmark": "LIBERO-Plus",
+   "cases": 10030,
+   "model": "FLUX-3",
+   "harness": "our harness",
+   "protocol_id": "de6b4b0d531ed9c28c516270e27fb4266e536b580017fc6f76e716cb1283cc34",
+   "seed": 0,
+   "weights_sha256": "b90a6ccfb2928cf9c3ef07ffa29f0b9003c58eb2854dcc88c67ac40bec6e3caf",
+   "seven_axis_pct": 81.94,
+   "total_pct": 81.83,
+   "rows_sha256_uncompressed": "827bb9f8dfcd8c42dca1fbb45d09fec07ae2850e39578b1e07490ff7b14a7f1f",
+   "file_sha256": "fddd0a26c9b66ff270aa42476a6b5fda08ec651ef58033f083725801a9f65d38",
+   "paper_tables": [
+    "Table Vb"
+   ]
+  },
+  {
+   "file": "flux3-data-lp.jsonl.gz",
+   "benchmark": "LIBERO-Plus",
+   "cases": 10030,
+   "model": "FLUX-3 + data",
+   "harness": "our harness",
+   "protocol_id": "de6b4b0d531ed9c28c516270e27fb4266e536b580017fc6f76e716cb1283cc34",
+   "seed": 0,
+   "weights_sha256": "83921f4d5377421d0ad1c2bde383b2e9985e1cd33a5fe8e5698722b75666a480",
+   "seven_axis_pct": 82.52,
+   "total_pct": 82.68,
+   "rows_sha256_uncompressed": "9424d110edc22c95cc42eb31075a91e2109d3f5c8cca0bf2be9bcf9dde65982b",
+   "file_sha256": "035948578b4cffcb217839f37f8d87adf46c6727b5599d570396bcf87b723729",
+   "paper_tables": [
+    "Table Vb"
+   ]
+  },
+  {
+   "file": "pi05-base-pass0-lpp.jsonl.gz",
+   "benchmark": "LIBERO-Plus-Plus",
+   "cases": 10000,
+   "model": "Base pi0.5",
+   "harness": "our harness",
+   "protocol_id": "e3356e4c9cf5abdea848272f5bfe035414b845e02ad3bdbf025148358d6e6e2e",
+   "seed": 0,
+   "weights_sha256": "8a240bac16cdc5c34168159bee284a40f9cf774bf01bbd0c406d87c43c4bce0b",
+   "seven_axis_pct": 85.64,
+   "total_pct": 84.74,
+   "rows_sha256_uncompressed": "793542ef8c7189c096b23a5e9ab2982ec5306d82fc61fde2ee158cf5936af001",
+   "file_sha256": "f06092997ea73130d71030812670617116a78d22fba1461d33a1c3791941cbde",
+   "paper_tables": [
+    "Table I",
+    "Table IV",
+    "Table Va",
+    "Table X"
+   ]
+  },
+  {
+   "file": "pi05-base-pass1-lpp.jsonl.gz",
+   "benchmark": "LIBERO-Plus-Plus",
+   "cases": 10000,
+   "model": "Base pi0.5",
+   "harness": "our harness",
+   "protocol_id": "e3356e4c9cf5abdea848272f5bfe035414b845e02ad3bdbf025148358d6e6e2e",
+   "seed": 1,
+   "weights_sha256": "8a240bac16cdc5c34168159bee284a40f9cf774bf01bbd0c406d87c43c4bce0b",
+   "seven_axis_pct": 85.88,
+   "total_pct": 84.95,
+   "rows_sha256_uncompressed": "a133856cf84867fc8c39551a636a4e08aeb464efe122cfbfc96c76aaf7a3b8c6",
+   "file_sha256": "e39b99696fc56c485deb04cc33fa863493553c38249672895470619df638a480",
+   "paper_tables": [
+    "Table I",
+    "Table IV",
+    "Table Va",
+    "Table X"
+   ]
+  },
+  {
+   "file": "pi05-lp-data-only-lpp.jsonl.gz",
+   "benchmark": "LIBERO-Plus-Plus",
+   "cases": 10000,
+   "model": "pi0.5, LIBERO-Plus training data only",
+   "harness": "our harness",
+   "protocol_id": "e3356e4c9cf5abdea848272f5bfe035414b845e02ad3bdbf025148358d6e6e2e",
+   "seed": 0,
+   "weights_sha256": "fe1b2249f3b4d8e2b87adcdc07163c64cce7eb702441a4063a4a5f08098064f3",
+   "seven_axis_pct": 87.43,
+   "total_pct": 86.72,
+   "rows_sha256_uncompressed": "4595d12f3c1fba715729911634320c57d07abadedf573b3ca0995db2dfb8d7ea",
+   "file_sha256": "b4b05ed167a5042460d4a4a8be2462119120c518c3f32fc2b93b6980f7eb8a1a",
+   "paper_tables": [
+    "Table IV"
+   ]
+  },
+  {
+   "file": "pi05-foursquare-gpt-lpp.jsonl.gz",
+   "benchmark": "LIBERO-Plus-Plus",
+   "cases": 10000,
+   "model": "pi0.5-Foursquare",
+   "harness": "our harness",
+   "protocol_id": "e3356e4c9cf5abdea848272f5bfe035414b845e02ad3bdbf025148358d6e6e2e",
+   "seed": 0,
+   "weights_sha256": "6ac6926ecea3350f0dbabdee6f4041a766123d2039770383c00c3172e9d2d8cb",
+   "seven_axis_pct": 93.59,
+   "total_pct": 93.37,
+   "rows_sha256_uncompressed": "3c8eca34318654a3a5ae042e44e8a4efd293e02e44b2bd5a29502bf7d2250d49",
+   "file_sha256": "205333546a5aa9ad096684a6214878b80b6e7434f035e621f10d2f21cc252137",
+   "paper_tables": [
+    "Table IV",
+    "Table Vb",
+    "Table X"
+   ]
+  },
+  {
+   "file": "pi05-foursquare-gpt-allenai-s7-lpp.jsonl.gz",
+   "benchmark": "LIBERO-Plus-Plus",
+   "cases": 10000,
+   "model": "pi0.5-Foursquare",
+   "harness": "AllenAI vla-evaluation-harness",
+   "protocol_id": "vla-eval@6cc3e1bd9fc4bed26fb0a3aabd342c5fed11ca09",
+   "seed": 7,
+   "weights_sha256": null,
+   "seven_axis_pct": 93.27,
+   "total_pct": 92.96,
+   "rows_sha256_uncompressed": "22b24105a01555eba21919915f25a0e22e78288d19d09e0999d4d6874f866e48",
+   "file_sha256": "89c8f08c2d5a45a889fe2045489a512a22a70a4884dac9871c56a6e02270b435",
+   "paper_tables": [
+    "Table IV"
+   ]
+  },
+  {
+   "file": "pi05-foursquare-qwen38-lpp.jsonl.gz",
+   "benchmark": "LIBERO-Plus-Plus",
+   "cases": 10000,
+   "model": "pi0.5-Foursquare, Qwen rewriter",
+   "harness": "our harness",
+   "protocol_id": "e3356e4c9cf5abdea848272f5bfe035414b845e02ad3bdbf025148358d6e6e2e",
+   "seed": 0,
+   "weights_sha256": "6ac6926ecea3350f0dbabdee6f4041a766123d2039770383c00c3172e9d2d8cb",
+   "seven_axis_pct": 93.55,
+   "total_pct": 93.34,
+   "rows_sha256_uncompressed": "77ede2e7f79e01d18445f6aa857b10d014d0e45a71fe67d2044b3568a1b68777",
+   "file_sha256": "ad497d7cb1badbe3fccec3965d869e4d28a8bd8ecd44123b4f5534d73ccb8c14",
+   "paper_tables": [
+    "Table IV"
+   ]
+  },
+  {
+   "file": "pi05-foursquare-qwen38-allenai-s7-lpp.jsonl.gz",
+   "benchmark": "LIBERO-Plus-Plus",
+   "cases": 10000,
+   "model": "pi0.5-Foursquare, Qwen rewriter",
+   "harness": "AllenAI vla-evaluation-harness",
+   "protocol_id": "vla-eval@6cc3e1bd9fc4bed26fb0a3aabd342c5fed11ca09",
+   "seed": 7,
+   "weights_sha256": null,
+   "seven_axis_pct": 93.47,
+   "total_pct": 93.21,
+   "rows_sha256_uncompressed": "8c2bcfd1515c232e39dec9e5250f814cdf12628a5f3373e32419ee69991bfb6b",
+   "file_sha256": "1dddafb870b040e584152d69f4ee427e23445cec072704c9f0ca882c9d50bd23",
+   "paper_tables": [
+    "Table IV"
+   ]
+  },
+  {
+   "file": "vladrop-lpp.jsonl.gz",
+   "benchmark": "LIBERO-Plus-Plus",
+   "cases": 10000,
+   "model": "VLADrop",
+   "harness": "our harness",
+   "protocol_id": "e3356e4c9cf5abdea848272f5bfe035414b845e02ad3bdbf025148358d6e6e2e",
+   "seed": 0,
+   "weights_sha256": "dcb29bf111623f6add545694943b274cf29c5f4b2dbba3b545b0f3f6b39263f4",
+   "seven_axis_pct": 82.86,
+   "total_pct": 81.94,
+   "rows_sha256_uncompressed": "6895e3e2a625a46c6c7b7c03f3a3aba2545dba142f186b1ad33b0c7effe84a82",
+   "file_sha256": "020b44d017bd6fabdeda753dad30a0ca29e7e4ca8b2996358be542a5247d9d3e",
+   "paper_tables": [
+    "Table IV",
+    "Table Va"
+   ]
+  },
+  {
+   "file": "openvla-oft-base-lpp.jsonl.gz",
+   "benchmark": "LIBERO-Plus-Plus",
+   "cases": 10000,
+   "model": "OpenVLA-OFT+",
+   "harness": "our harness",
+   "protocol_id": "47babd8856d995e72602d9fede9257224a7fd5868987fe513732ed96c846b63a",
+   "seed": 0,
+   "weights_sha256": "78d028a438a099d00c58391ccc204a29adabd213d32eae629563bcebcede171e",
+   "seven_axis_pct": 82.27,
+   "total_pct": 81.07,
+   "rows_sha256_uncompressed": "bd3052c7b9fad2870577de9534882f60c197e9b27cd4e79f9d129bacd12c53f2",
+   "file_sha256": "db90f8713cdf4ca2275f3d446a04e96b561129ed7e0bfbf9067db5ae0b39432b",
+   "paper_tables": [
+    "Table IV",
+    "Table Va"
+   ]
+  },
+  {
+   "file": "openvla-oft-data-lpp.jsonl.gz",
+   "benchmark": "LIBERO-Plus-Plus",
+   "cases": 10000,
+   "model": "OpenVLA-OFT+ + data",
+   "harness": "our harness",
+   "protocol_id": "47babd8856d995e72602d9fede9257224a7fd5868987fe513732ed96c846b63a",
+   "seed": 0,
+   "weights_sha256": "8581198f9351ccacaf9f3e907ed8eb56c2fc3eb5a5abbbe120278d008cabf796",
+   "seven_axis_pct": 88.82,
+   "total_pct": 88.57,
+   "rows_sha256_uncompressed": "73d360e669693fed9b67f32bb442ab333e2576a369c3568b6b043e724bbd7ce6",
+   "file_sha256": "a7bf6809dd517576ccde569e0731be3946feaebc8766ad569b6f17dcd2d25ce4",
+   "paper_tables": [
+    "Table IV",
+    "Table Vb"
+   ]
+  },
+  {
+   "file": "openvla-oft-data-rewriter-lpp.jsonl.gz",
+   "benchmark": "LIBERO-Plus-Plus",
+   "cases": 10000,
+   "model": "OpenVLA-OFT+ + data + rewriter",
+   "harness": "our harness",
+   "protocol_id": "47babd8856d995e72602d9fede9257224a7fd5868987fe513732ed96c846b63a",
+   "seed": 0,
+   "weights_sha256": "8581198f9351ccacaf9f3e907ed8eb56c2fc3eb5a5abbbe120278d008cabf796",
+   "seven_axis_pct": 89.44,
+   "total_pct": 89.42,
+   "rows_sha256_uncompressed": "5cdcb25c5953933baa149e397c746a4e2be30a23812ee650285ad48333d19077",
+   "file_sha256": "bf5519bf30ebf5525a34125094b911fa540c45bee856eb83e56c2c4f0599d617",
+   "paper_tables": [
+    "Table IV",
+    "Table Vb"
+   ]
+  }
+ ]
+}

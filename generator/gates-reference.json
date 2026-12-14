@@ -1,0 +1,2654 @@
+{
+ "what": "LIBERO-Plus-Plus: matching gates from LIBERO-Plus test metadata, aggregates only",
+ "test_cases": 10030,
+ "set_size": 10000,
+ "null": {
+  "draws": 500,
+  "seed": 20261107,
+  "percentile": 95,
+  "with_replacement": true
+ },
+ "rank_subset": {
+  "size": 2000,
+  "salt": "libero-plus-heldout-rank-v1",
+  "strata": "factor x suite x task"
+ },
+ "sources": {
+  "camera": [
+   "parametric"
+  ],
+  "robot": [
+   "parametric"
+  ],
+  "noise": [
+   "parametric"
+  ],
+  "light": [
+   "extended",
+   "pool"
+  ],
+  "background": [
+   "extended",
+   "pool"
+  ],
+  "layout": [
+   "extended",
+   "pool"
+  ],
+  "language": [
+   "pool",
+   "writer"
+  ]
+ },
+ "bin_specs": {
+  "camera_angle_deg": {
+   "kind": "edges",
+   "zero_bin": true,
+   "edges": [
+    11.662231487766999,
+    27.005485943600952,
+    43.549363912075584,
+    59.741526101184704
+   ],
+   "min": 0.0,
+   "max": 76.27013446391932
+  },
+  "camera_distance_frac": {
+   "kind": "edges",
+   "zero_bin": true,
+   "edges": [
+    0.36400000000000016,
+    0.53,
+    0.69,
+    0.8460000000000003
+   ],
+   "min": 0.0,
+   "max": 1.0
+  },
+  "robot_offset_rad": {
+   "kind": "values",
+   "values": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+   ]
+  },
+  "noise_severity": {
+   "kind": "edges",
+   "zero_bin": false,
+   "edges": [
+    3.0,
+    5.0,
+    7.0,
+    9.0
+   ],
+   "min": 1.0,
+   "max": 10.0
+  },
+  "light_change": {
+   "kind": "edges",
+   "zero_bin": false,
+   "edges": [
+    0.5,
+    0.7,
+    0.8000000000000002,
+    1.1
+   ],
+   "min": 0.10000000000000009,
+   "max": 1.5
+  },
+  "distractor": {
+   "kind": "values",
+   "values": [
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0
+   ]
+  },
+  "displacement": {
+   "kind": "edges",
+   "zero_bin": false,
+   "edges": [
+    2.7322089645626666,
+    3.9569938429650877,
+    8.813805106824226,
+    33.287101997981075
+   ],
+   "min": 0.6254133739551384,
+   "max": 44.71952703154488
+  },
+  "language_edit": {
+   "kind": "edges",
+   "zero_bin": false,
+   "edges": [
+    0.3894736842105263,
+    0.4941717376605815,
+    0.5846936114732725,
+    0.6590909090909091
+   ],
+   "min": 0.08,
+   "max": 0.8409090909090909
+  },
+  "language_jaccard_dist": {
+   "kind": "edges",
+   "zero_bin": false,
+   "edges": [
+    0.47058823529411764,
+    0.5882352941176471,
+    0.7,
+    0.8235294117647058
+   ],
+   "min": 0.07692307692307687,
+   "max": 0.975
+  }
+ },
+ "ranges": {
+  "camera_angle_deg": {
+   "min": 0.0,
+   "max": 76.27013446391932
+  },
+  "camera_distance_frac": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "robot_offset_rad": {
+   "min": 0.1,
+   "max": 0.5
+  },
+  "noise_severity": {
+   "min": 1.0,
+   "max": 10.0
+  },
+  "light_change": {
+   "min": 0.10000000000000009,
+   "max": 1.5
+  },
+  "distractor": {
+   "min": 1.0,
+   "max": 5.0
+  },
+  "displacement": {
+   "min": 0.6254133739551384,
+   "max": 44.71952703154488
+  },
+  "language_edit": {
+   "min": 0.08,
+   "max": 0.8409090909090909
+  },
+  "language_jaccard_dist": {
+   "min": 0.07692307692307687,
+   "max": 0.975
+  }
+ },
+ "level_agreement": {
+  "camera:camera_angle_deg": {
+   "cases": 1599,
+   "spearman": 0.233,
+   "median_by_level": {
+    "1": 15.0258,
+    "2": 16.9822,
+    "3": 25.7574,
+    "4": 18.7888,
+    "5": 43.0018
+   }
+  },
+  "camera:camera_distance_frac": {
+   "cases": 1599,
+   "spearman": 0.05,
+   "median_by_level": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0
+   }
+  },
+  "camera:camera_angle_max_deg": {
+   "cases": 1599,
+   "spearman": 0.226,
+   "median_by_level": {
+    "1": 15.0,
+    "2": 15.0,
+    "3": 23.0,
+    "4": 15.0,
+    "5": 41.0
+   }
+  },
+  "camera:camera_position_m": {
+   "cases": 1599,
+   "spearman": 0.33,
+   "median_by_level": {
+    "1": 0.2513,
+    "2": 0.3586,
+    "3": 0.4887,
+    "4": 0.4512,
+    "5": 0.5413
+   }
+  },
+  "robot:robot_offset_rad": {
+   "cases": 1550,
+   "spearman": 0.458,
+   "median_by_level": {
+    "1": 0.2,
+    "2": 0.3,
+    "3": 0.3,
+    "4": 0.4,
+    "5": 0.4
+   }
+  },
+  "robot:robot_offset_max_joint_rad": {
+   "cases": 1550,
+   "spearman": 0.42,
+   "median_by_level": {
+    "1": 0.138,
+    "2": 0.1936,
+    "3": 0.2189,
+    "4": 0.2499,
+    "5": 0.2774
+   }
+  },
+  "noise:noise_severity": {
+   "cases": 1601,
+   "spearman": 0.56,
+   "median_by_level": {
+    "1": 4.0,
+    "2": 4.0,
+    "3": 7.0,
+    "4": 8.0,
+    "5": 9.0
+   }
+  },
+  "noise:severity within motion_blur": {
+   "cases": 336,
+   "spearman": 0.664
+  },
+  "noise:severity within gaussian_blur": {
+   "cases": 341,
+   "spearman": 0.609
+  },
+  "noise:severity within zoom_blur": {
+   "cases": 288,
+   "spearman": 0.689
+  },
+  "noise:severity within fog": {
+   "cases": 272,
+   "spearman": 0.613
+  },
+  "noise:severity within glass_blur": {
+   "cases": 364,
+   "spearman": 0.486
+  },
+  "light:light_change": {
+   "cases": 1021,
+   "spearman": 0.113,
+   "median_by_level": {
+    "1": 0.8,
+    "2": 0.7,
+    "3": 0.8,
+    "4": 0.8,
+    "5": 0.8
+   }
+  },
+  "light:light_diffuse_change": {
+   "cases": 1021,
+   "spearman": 0.14,
+   "median_by_level": {
+    "1": 0.5,
+    "2": 0.5,
+    "3": 0.3,
+    "4": 0.5,
+    "5": 0.5
+   }
+  },
+  "light:light_specular_change": {
+   "cases": 1021,
+   "spearman": -0.001,
+   "median_by_level": {
+    "1": 0.4,
+    "2": 0.3,
+    "3": 0.3333,
+    "4": 0.3333,
+    "5": 0.3
+   }
+  },
+  "light:light_dir_change_deg": {
+   "cases": 1021,
+   "spearman": 0.086,
+   "median_by_level": {
+    "1": 81.4692,
+    "2": 81.4692,
+    "3": 90.0,
+    "4": 90.0,
+    "5": 90.0
+   }
+  },
+  "light:light_shadow_lights": {
+   "cases": 1021,
+   "spearman": 0.11,
+   "median_by_level": {
+    "1": 0.0,
+    "2": 2.0,
+    "3": 2.0,
+    "4": 2.0,
+    "5": 2.0
+   }
+  },
+  "layout:layout_added": {
+   "cases": 829,
+   "spearman": 0.095,
+   "median_by_level": {
+    "1": 3.0,
+    "2": 4.0,
+    "3": 3.0,
+    "4": 4.0,
+    "5": 4.0
+   }
+  },
+  "layout:layout_shift_m": {
+   "cases": 696,
+   "spearman": 0.468,
+   "median_by_level": {
+    "1": 0.0285,
+    "2": 0.0297,
+    "3": 0.0345,
+    "4": 0.056,
+    "5": 0.1153
+   }
+  },
+  "language:language_edit": {
+   "cases": 1537,
+   "spearman": 0.224,
+   "median_by_level": {
+    "1": 0.5202,
+    "2": 0.493,
+    "3": 0.5,
+    "4": 0.544,
+    "5": 0.627
+   }
+  },
+  "language:language_jaccard_dist": {
+   "cases": 1537,
+   "spearman": 0.26,
+   "median_by_level": {
+    "1": 0.6043,
+    "2": 0.6111,
+    "3": 0.5833,
+    "4": 0.6522,
+    "5": 0.8038
+   }
+  }
+ },
+ "test_distributions": {
+  "bin:camera_angle_deg": {
+   "b0:=0": 313,
+   "b1:[0,11.66]": 259,
+   "b2:(11.66,27.01]": 257,
+   "b3:(27.01,43.55]": 258,
+   "b4:(43.55,59.74]": 255,
+   "b5:(59.74,76.2701]": 257
+  },
+  "bin:camera_distance_frac": {
+   "b0:=0": 1286,
+   "b1:[0,0.364]": 63,
+   "b2:(0.364,0.53]": 64,
+   "b3:(0.53,0.69]": 63,
+   "b4:(0.69,0.846]": 60,
+   "b5:(0.846,1]": 63
+  },
+  "bin:language_edit": {
+   "b0:[0.08,0.3895]": 309,
+   "b1:(0.3895,0.4942]": 306,
+   "b2:(0.4942,0.5847]": 307,
+   "b3:(0.5847,0.6591]": 309,
+   "b4:(0.6591,0.840909]": 306
+  },
+  "bin:language_jaccard_dist": {
+   "b0:[0.0769231,0.4706]": 310,
+   "b1:(0.4706,0.5882]": 306,
+   "b2:(0.5882,0.7]": 312,
+   "b3:(0.7,0.8235]": 317,
+   "b4:(0.8235,0.975]": 292
+  },
+  "bin:layout_magnitude": {
+   "displacement:b0:[0.625413,2.732]": 140,
+   "displacement:b1:(2.732,3.957]": 139,
+   "displacement:b2:(3.957,8.814]": 139,
+   "displacement:b3:(8.814,33.29]": 139,
+   "displacement:b4:(33.29,44.7195]": 139,
+   "distractor:=1": 106,
+   "distractor:=2": 151,
+   "distractor:=3": 180,
+   "distractor:=4": 185,
+   "distractor:=5": 207
+  },
+  "bin:light_change": {
+   "b0:[0.1,0.5]": 310,
+   "b1:(0.5,0.7]": 182,
+   "b2:(0.7,0.8]": 196,
+   "b3:(0.8,1.1]": 271,
+   "b4:(1.1,1.5]": 183
+  },
+  "bin:noise_severity": {
+   "b0:[1,3]": 348,
+   "b1:(3,5]": 335,
+   "b2:(5,7]": 367,
+   "b3:(7,9]": 371,
+   "b4:(9,10]": 180
+  },
+  "bin:robot_offset_rad": {
+   "=0.1": 156,
+   "=0.2": 307,
+   "=0.3": 350,
+   "=0.4": 366,
+   "=0.5": 371
+  },
+  "cat:background_family": {
+   "Bricks": 63,
+   "CarbonFiber": 5,
+   "CardboardPlain": 13,
+   "CardboardPleated": 15,
+   "CardboardPleatedWrinkled": 14,
+   "CliffDesert": 164,
+   "Cobblestone": 43,
+   "FabricCanvas": 34,
+   "FabricCarpet": 22,
+   "FabricCarpetFine": 4,
+   "FabricCarpetPatchy": 4,
+   "FabricCashmere": 11,
+   "FabricCotton": 26,
+   "FabricCottonBroadCloth": 7,
+   "FabricCottonTwill": 10,
+   "FabricCreasesWrinkles": 5,
+   "FabricDenim": 45,
+   "FabricFleece": 26,
+   "FabricLeather": 10,
+   "FabricLeatherBlack": 19,
+   "FabricLeatherCrocodile": 25,
+   "FabricLeatherRed": 7,
+   "FabricLeatherWhite": 6,
+   "FabricLinen": 18,
+   "FabricModeledCotton": 8,
+   "FabricModeledDenim": 9,
+   "FabricModeledLinen": 6,
+   "FabricModeledNylon": 8,
+   "FabricModeledPolyester": 2,
+   "FabricModeledWool": 6,
+   "FabricMuslin": 3,
+   "FabricPolyester": 20,
+   "FabricRope": 6,
+   "FabricString": 17,
+   "FabricSuedeFine": 9,
+   "FabricSuedePatchy": 2,
+   "FabricTarpPlastic": 11,
+   "FabricTowel": 7,
+   "FabricWeaveCouch": 5,
+   "FabricWeaveRug": 7,
+   "FabricWeaveWooly": 8,
+   "FabricWeaveZigZag": 12,
+   "FabricWicker": 15,
+   "FabricWool": 7,
+   "Marble": 5,
+   "Tiles": 22,
+   "WoodFine": 27,
+   "brick-disp": 9,
+   "brown-ceramic": 9,
+   "cliffde-ao": 15,
+   "cobble": 16,
+   "dapper": 10,
+   "dark": 15,
+   "gray": 3,
+   "light": 1,
+   "light-gray": 3,
+   "marble": 10,
+   "marble-gloss": 1,
+   "martin": 13,
+   "rustic": 6,
+   "seamless": 139,
+   "white-marble": 5,
+   "wood-plank": 3
+  },
+  "cat:background_kind": {
+   "table": 613,
+   "tb": 463
+  },
+  "cat:camera_family": {
+   "distance": 313,
+   "orbit": 992,
+   "turn_tilt": 294
+  },
+  "cat:distractor_type": {
+   "bag_of_yeast": 187,
+   "bottle_of_alfredo_sauce": 211,
+   "bottle_of_antihistamines": 230,
+   "bottle_of_aspirin": 178,
+   "bottle_of_baby_oil": 232,
+   "bottle_of_barbecue_sauce__2": 221,
+   "box_of_shampoo__1": 222,
+   "box_of_vegetable_juice__1": 228,
+   "box_of_yogurt__1": 208,
+   "boxed_ink_cartridge__3": 201,
+   "can_of_sardines": 184,
+   "can_of_soda__1": 220,
+   "canned_food__1": 201
+  },
+  "cat:layout_kind": {
+   "displacement": 696,
+   "distractor": 829
+  },
+  "cat:light_shadow_lights": {
+   "0": 514,
+   "2": 550,
+   "3": 78
+  },
+  "cat:noise_type": {
+   "fog": 272,
+   "gaussian_blur": 341,
+   "glass_blur": 364,
+   "motion_blur": 336,
+   "zoom_blur": 288
+  },
+  "factor": {
+   "background": 1076,
+   "camera": 1599,
+   "language": 1537,
+   "layout": 1525,
+   "light": 1142,
+   "noise": 1601,
+   "robot": 1550
+  },
+  "suite": {
+   "libero_10": 2519,
+   "libero_goal": 2591,
+   "libero_object": 2518,
+   "libero_spatial": 2402
+  }
+ },
+ "test_task_cases": {
+  "libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it": 281,
+  "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it": 304,
+  "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it": 278,
+  "libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove": 233,
+  "libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket": 194,
+  "libero_10/LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket": 212,
+  "libero_10/LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket": 210,
+  "libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate": 287,
+  "libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate": 283,
+  "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy": 237,
+  "libero_goal/open_the_middle_drawer_of_the_cabinet": 268,
+  "libero_goal/open_the_top_drawer_and_put_the_bowl_inside": 324,
+  "libero_goal/push_the_plate_to_the_front_of_the_stove": 270,
+  "libero_goal/put_the_bowl_on_the_plate": 235,
+  "libero_goal/put_the_bowl_on_the_stove": 156,
+  "libero_goal/put_the_bowl_on_top_of_the_cabinet": 243,
+  "libero_goal/put_the_cream_cheese_in_the_bowl": 291,
+  "libero_goal/put_the_wine_bottle_on_the_rack": 302,
+  "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet": 270,
+  "libero_goal/turn_on_the_stove": 232,
+  "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket": 242,
+  "libero_object/pick_up_the_bbq_sauce_and_place_it_in_the_basket": 292,
+  "libero_object/pick_up_the_butter_and_place_it_in_the_basket": 273,
+  "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket": 257,
+  "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket": 173,
+  "libero_object/pick_up_the_ketchup_and_place_it_in_the_basket": 214,
+  "libero_object/pick_up_the_milk_and_place_it_in_the_basket": 272,
+  "libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket": 280,
+  "libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket": 264,
+  "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket": 251,
+  "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate": 231,
+  "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate": 267,
+  "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate": 280,
+  "libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate": 232,
+  "libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate": 180,
+  "libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate": 198,
+  "libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate": 246,
+  "libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate": 256,
+  "libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate": 269,
+  "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate": 243
+ },
+ "tv_bounds": {
+  "bin:camera_angle_deg": 0.0317,
+  "bin:camera_distance_frac": 0.02312,
+  "bin:language_edit": 0.03353,
+  "bin:language_jaccard_dist": 0.03222,
+  "bin:layout_magnitude": 0.04088,
+  "bin:light_change": 0.03456,
+  "bin:noise_severity": 0.0336,
+  "bin:robot_offset_rad": 0.03254,
+  "cat:background_family": 0.08271,
+  "cat:background_kind": 0.02886,
+  "cat:camera_family": 0.02445,
+  "cat:distractor_type": 0.03536,
+  "cat:layout_kind": 0.02519,
+  "cat:light_shadow_lights": 0.02971,
+  "cat:noise_type": 0.03356,
+  "factor": 0.00072,
+  "suite": 0.00042,
+  "task": 0.00131
+ },
+ "bin_upper_excess": {
+  "bin:camera_angle_deg|b0:=0": 0.01776,
+  "bin:camera_angle_deg|b1:[0,11.66]": 0.01501,
+  "bin:camera_angle_deg|b2:(11.66,27.01]": 0.01308,
+  "bin:camera_angle_deg|b3:(27.01,43.55]": 0.01308,
+  "bin:camera_angle_deg|b4:(43.55,59.74]": 0.01118,
+  "bin:camera_angle_deg|b5:(59.74,76.2701]": 0.00996,
+  "bin:camera_distance_frac|b0:=0": 0.01568,
+  "bin:camera_distance_frac|b1:[0,0.364]": 0.00846,
+  "bin:camera_distance_frac|b2:(0.364,0.53]": 0.00724,
+  "bin:camera_distance_frac|b3:(0.53,0.69]": 0.00783,
+  "bin:camera_distance_frac|b4:(0.69,0.846]": 0.00782,
+  "bin:camera_distance_frac|b5:(0.846,1]": 0.00723,
+  "bin:language_edit|b0:[0.08,0.3895]": 0.01683,
+  "bin:language_edit|b1:(0.3895,0.4942]": 0.01552,
+  "bin:language_edit|b2:(0.4942,0.5847]": 0.01618,
+  "bin:language_edit|b3:(0.5847,0.6591]": 0.01422,
+  "bin:language_edit|b4:(0.6591,0.840909]": 0.01487,
+  "bin:language_jaccard_dist|b0:[0.0769231,0.4706]": 0.01556,
+  "bin:language_jaccard_dist|b1:(0.4706,0.5882]": 0.01683,
+  "bin:language_jaccard_dist|b2:(0.5882,0.7]": 0.01749,
+  "bin:language_jaccard_dist|b3:(0.7,0.8235]": 0.01619,
+  "bin:language_jaccard_dist|b4:(0.8235,0.975]": 0.01618,
+  "bin:layout_magnitude|displacement:b0:[0.625413,2.732]": 0.01149,
+  "bin:layout_magnitude|displacement:b1:(2.732,3.957]": 0.01152,
+  "bin:layout_magnitude|displacement:b2:(3.957,8.814]": 0.01346,
+  "bin:layout_magnitude|displacement:b3:(8.814,33.29]": 0.01083,
+  "bin:layout_magnitude|displacement:b4:(33.29,44.7195]": 0.01086,
+  "bin:layout_magnitude|distractor:=1": 0.01075,
+  "bin:layout_magnitude|distractor:=2": 0.01217,
+  "bin:layout_magnitude|distractor:=3": 0.01226,
+  "bin:layout_magnitude|distractor:=4": 0.01421,
+  "bin:layout_magnitude|distractor:=5": 0.01364,
+  "bin:light_change|b0:[0.1,0.5]": 0.01941,
+  "bin:light_change|b1:(0.5,0.7]": 0.01466,
+  "bin:light_change|b2:(0.7,0.8]": 0.01734,
+  "bin:light_change|b3:(0.8,1.1]": 0.01753,
+  "bin:light_change|b4:(1.1,1.5]": 0.01726,
+  "bin:noise_severity|b0:[1,3]": 0.0156,
+  "bin:noise_severity|b1:(3,5]": 0.01806,
+  "bin:noise_severity|b2:(5,7]": 0.01748,
+  "bin:noise_severity|b3:(7,9]": 0.01811,
+  "bin:noise_severity|b4:(9,10]": 0.01281,
+  "bin:robot_offset_rad|=0.1": 0.01114,
+  "bin:robot_offset_rad|=0.2": 0.01705,
+  "bin:robot_offset_rad|=0.3": 0.01773,
+  "bin:robot_offset_rad|=0.4": 0.01649,
+  "bin:robot_offset_rad|=0.5": 0.01714
+ },
+ "cell_quota": {
+  "background|libero_10": {
+   "libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it": 33,
+   "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it": 45,
+   "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it": 28,
+   "libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove": 31,
+   "libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket": 8,
+   "libero_10/LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket": 13,
+   "libero_10/LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket": 35,
+   "libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate": 44,
+   "libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate": 39,
+   "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy": 13
+  },
+  "background|libero_goal": {
+   "libero_goal/open_the_middle_drawer_of_the_cabinet": 30,
+   "libero_goal/open_the_top_drawer_and_put_the_bowl_inside": 45,
+   "libero_goal/push_the_plate_to_the_front_of_the_stove": 27,
+   "libero_goal/put_the_bowl_on_the_plate": 30,
+   "libero_goal/put_the_bowl_on_the_stove": 6,
+   "libero_goal/put_the_bowl_on_top_of_the_cabinet": 13,
+   "libero_goal/put_the_cream_cheese_in_the_bowl": 32,
+   "libero_goal/put_the_wine_bottle_on_the_rack": 46,
+   "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet": 41,
+   "libero_goal/turn_on_the_stove": 11
+  },
+  "background|libero_object": {
+   "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket": 32,
+   "libero_object/pick_up_the_bbq_sauce_and_place_it_in_the_basket": 47,
+   "libero_object/pick_up_the_butter_and_place_it_in_the_basket": 21,
+   "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket": 22,
+   "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket": 5,
+   "libero_object/pick_up_the_ketchup_and_place_it_in_the_basket": 11,
+   "libero_object/pick_up_the_milk_and_place_it_in_the_basket": 32,
+   "libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket": 40,
+   "libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket": 25,
+   "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket": 13
+  },
+  "background|libero_spatial": {
+   "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate": 29,
+   "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate": 46,
+   "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate": 26,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate": 20,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate": 6,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate": 10,
+   "libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate": 31,
+   "libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate": 35,
+   "libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate": 41,
+   "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate": 14
+  },
+  "camera|libero_10": {
+   "libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it": 47,
+   "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it": 47,
+   "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it": 40,
+   "libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove": 43,
+   "libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket": 49,
+   "libero_10/LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket": 20,
+   "libero_10/LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket": 32,
+   "libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate": 47,
+   "libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate": 46,
+   "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy": 46
+  },
+  "camera|libero_goal": {
+   "libero_goal/open_the_middle_drawer_of_the_cabinet": 21,
+   "libero_goal/open_the_top_drawer_and_put_the_bowl_inside": 47,
+   "libero_goal/push_the_plate_to_the_front_of_the_stove": 48,
+   "libero_goal/put_the_bowl_on_the_plate": 31,
+   "libero_goal/put_the_bowl_on_the_stove": 32,
+   "libero_goal/put_the_bowl_on_top_of_the_cabinet": 49,
+   "libero_goal/put_the_cream_cheese_in_the_bowl": 48,
+   "libero_goal/put_the_wine_bottle_on_the_rack": 42,
+   "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet": 40,
+   "libero_goal/turn_on_the_stove": 46
+  },
+  "camera|libero_object": {
+   "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket": 21,
+   "libero_object/pick_up_the_bbq_sauce_and_place_it_in_the_basket": 47,
+   "libero_object/pick_up_the_butter_and_place_it_in_the_basket": 48,
+   "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket": 41,
+   "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket": 20,
+   "libero_object/pick_up_the_ketchup_and_place_it_in_the_basket": 47,
+   "libero_object/pick_up_the_milk_and_place_it_in_the_basket": 47,
+   "libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket": 26,
+   "libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket": 47,
+   "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket": 49
+  },
+  "camera|libero_spatial": {
+   "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate": 6,
+   "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate": 35,
+   "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate": 47,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate": 42,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate": 33,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate": 37,
+   "libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate": 48,
+   "libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate": 46,
+   "libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate": 43,
+   "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate": 37
+  },
+  "language|libero_10": {
+   "libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it": 41,
+   "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it": 47,
+   "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it": 42,
+   "libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove": 30,
+   "libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket": 41,
+   "libero_10/LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket": 45,
+   "libero_10/LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket": 21,
+   "libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate": 42,
+   "libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate": 46,
+   "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy": 28
+  },
+  "language|libero_goal": {
+   "libero_goal/open_the_middle_drawer_of_the_cabinet": 46,
+   "libero_goal/open_the_top_drawer_and_put_the_bowl_inside": 49,
+   "libero_goal/push_the_plate_to_the_front_of_the_stove": 39,
+   "libero_goal/put_the_bowl_on_the_plate": 35,
+   "libero_goal/put_the_bowl_on_the_stove": 19,
+   "libero_goal/put_the_bowl_on_top_of_the_cabinet": 44,
+   "libero_goal/put_the_cream_cheese_in_the_bowl": 47,
+   "libero_goal/put_the_wine_bottle_on_the_rack": 49,
+   "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet": 39,
+   "libero_goal/turn_on_the_stove": 40
+  },
+  "language|libero_object": {
+   "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket": 23,
+   "libero_object/pick_up_the_bbq_sauce_and_place_it_in_the_basket": 26,
+   "libero_object/pick_up_the_butter_and_place_it_in_the_basket": 28,
+   "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket": 48,
+   "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket": 34,
+   "libero_object/pick_up_the_ketchup_and_place_it_in_the_basket": 37,
+   "libero_object/pick_up_the_milk_and_place_it_in_the_basket": 42,
+   "libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket": 43,
+   "libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket": 36,
+   "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket": 36
+  },
+  "language|libero_spatial": {
+   "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate": 46,
+   "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate": 28,
+   "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate": 37,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate": 46,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate": 45,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate": 32,
+   "libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate": 42,
+   "libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate": 32,
+   "libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate": 35,
+   "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate": 47
+  },
+  "layout|libero_10": {
+   "libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it": 26,
+   "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it": 23,
+   "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it": 39,
+   "libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove": 25,
+   "libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket": 13,
+   "libero_10/LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket": 34,
+   "libero_10/LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket": 34,
+   "libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate": 35,
+   "libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate": 35,
+   "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy": 47
+  },
+  "layout|libero_goal": {
+   "libero_goal/open_the_middle_drawer_of_the_cabinet": 44,
+   "libero_goal/open_the_top_drawer_and_put_the_bowl_inside": 45,
+   "libero_goal/push_the_plate_to_the_front_of_the_stove": 46,
+   "libero_goal/put_the_bowl_on_the_plate": 44,
+   "libero_goal/put_the_bowl_on_the_stove": 28,
+   "libero_goal/put_the_bowl_on_top_of_the_cabinet": 34,
+   "libero_goal/put_the_cream_cheese_in_the_bowl": 43,
+   "libero_goal/put_the_wine_bottle_on_the_rack": 48,
+   "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet": 44,
+   "libero_goal/turn_on_the_stove": 47
+  },
+  "layout|libero_object": {
+   "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket": 41,
+   "libero_object/pick_up_the_bbq_sauce_and_place_it_in_the_basket": 44,
+   "libero_object/pick_up_the_butter_and_place_it_in_the_basket": 44,
+   "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket": 38,
+   "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket": 27,
+   "libero_object/pick_up_the_ketchup_and_place_it_in_the_basket": 25,
+   "libero_object/pick_up_the_milk_and_place_it_in_the_basket": 45,
+   "libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket": 48,
+   "libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket": 42,
+   "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket": 47
+  },
+  "layout|libero_spatial": {
+   "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate": 44,
+   "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate": 38,
+   "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate": 45,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate": 32,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate": 27,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate": 37,
+   "libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate": 45,
+   "libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate": 40,
+   "libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate": 34,
+   "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate": 43
+  },
+  "light|libero_10": {
+   "libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it": 42,
+   "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it": 48,
+   "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it": 38,
+   "libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove": 24,
+   "libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket": 4,
+   "libero_10/LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket": 13,
+   "libero_10/LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket": 18,
+   "libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate": 33,
+   "libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate": 31,
+   "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy": 22
+  },
+  "light|libero_goal": {
+   "libero_goal/open_the_middle_drawer_of_the_cabinet": 42,
+   "libero_goal/open_the_top_drawer_and_put_the_bowl_inside": 49,
+   "libero_goal/push_the_plate_to_the_front_of_the_stove": 36,
+   "libero_goal/put_the_bowl_on_the_plate": 26,
+   "libero_goal/put_the_bowl_on_the_stove": 4,
+   "libero_goal/put_the_bowl_on_top_of_the_cabinet": 13,
+   "libero_goal/put_the_cream_cheese_in_the_bowl": 25,
+   "libero_goal/put_the_wine_bottle_on_the_rack": 34,
+   "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet": 28,
+   "libero_goal/turn_on_the_stove": 21
+  },
+  "light|libero_object": {
+   "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket": 41,
+   "libero_object/pick_up_the_bbq_sauce_and_place_it_in_the_basket": 48,
+   "libero_object/pick_up_the_butter_and_place_it_in_the_basket": 45,
+   "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket": 31,
+   "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket": 4,
+   "libero_object/pick_up_the_ketchup_and_place_it_in_the_basket": 13,
+   "libero_object/pick_up_the_milk_and_place_it_in_the_basket": 26,
+   "libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket": 34,
+   "libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket": 32,
+   "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket": 22
+  },
+  "light|libero_spatial": {
+   "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate": 42,
+   "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate": 49,
+   "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate": 44,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate": 31,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate": 4,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate": 10,
+   "libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate": 24,
+   "libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate": 34,
+   "libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate": 32,
+   "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate": 21
+  },
+  "noise|libero_10": {
+   "libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it": 47,
+   "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it": 47,
+   "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it": 48,
+   "libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove": 46,
+   "libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket": 39,
+   "libero_10/LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket": 46,
+   "libero_10/LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket": 35,
+   "libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate": 47,
+   "libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate": 44,
+   "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy": 46
+  },
+  "noise|libero_goal": {
+   "libero_goal/open_the_middle_drawer_of_the_cabinet": 42,
+   "libero_goal/open_the_top_drawer_and_put_the_bowl_inside": 41,
+   "libero_goal/push_the_plate_to_the_front_of_the_stove": 33,
+   "libero_goal/put_the_bowl_on_the_plate": 32,
+   "libero_goal/put_the_bowl_on_the_stove": 29,
+   "libero_goal/put_the_bowl_on_top_of_the_cabinet": 46,
+   "libero_goal/put_the_cream_cheese_in_the_bowl": 47,
+   "libero_goal/put_the_wine_bottle_on_the_rack": 42,
+   "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet": 38,
+   "libero_goal/turn_on_the_stove": 29
+  },
+  "noise|libero_object": {
+   "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket": 42,
+   "libero_object/pick_up_the_bbq_sauce_and_place_it_in_the_basket": 41,
+   "libero_object/pick_up_the_butter_and_place_it_in_the_basket": 44,
+   "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket": 42,
+   "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket": 44,
+   "libero_object/pick_up_the_ketchup_and_place_it_in_the_basket": 43,
+   "libero_object/pick_up_the_milk_and_place_it_in_the_basket": 39,
+   "libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket": 41,
+   "libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket": 42,
+   "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket": 44
+  },
+  "noise|libero_spatial": {
+   "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate": 32,
+   "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate": 35,
+   "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate": 40,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate": 34,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate": 28,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate": 34,
+   "libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate": 31,
+   "libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate": 37,
+   "libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate": 41,
+   "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate": 39
+  },
+  "robot|libero_10": {
+   "libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it": 44,
+   "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it": 44,
+   "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it": 42,
+   "libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove": 34,
+   "libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket": 39,
+   "libero_10/LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket": 41,
+   "libero_10/LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket": 35,
+   "libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate": 38,
+   "libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate": 42,
+   "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy": 34
+  },
+  "robot|libero_goal": {
+   "libero_goal/open_the_middle_drawer_of_the_cabinet": 43,
+   "libero_goal/open_the_top_drawer_and_put_the_bowl_inside": 45,
+   "libero_goal/push_the_plate_to_the_front_of_the_stove": 40,
+   "libero_goal/put_the_bowl_on_the_plate": 37,
+   "libero_goal/put_the_bowl_on_the_stove": 38,
+   "libero_goal/put_the_bowl_on_top_of_the_cabinet": 43,
+   "libero_goal/put_the_cream_cheese_in_the_bowl": 46,
+   "libero_goal/put_the_wine_bottle_on_the_rack": 39,
+   "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet": 40,
+   "libero_goal/turn_on_the_stove": 37
+  },
+  "robot|libero_object": {
+   "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket": 42,
+   "libero_object/pick_up_the_bbq_sauce_and_place_it_in_the_basket": 38,
+   "libero_object/pick_up_the_butter_and_place_it_in_the_basket": 42,
+   "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket": 34,
+   "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket": 39,
+   "libero_object/pick_up_the_ketchup_and_place_it_in_the_basket": 38,
+   "libero_object/pick_up_the_milk_and_place_it_in_the_basket": 40,
+   "libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket": 46,
+   "libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket": 40,
+   "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket": 38
+  },
+  "robot|libero_spatial": {
+   "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate": 32,
+   "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate": 35,
+   "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate": 40,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate": 27,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate": 37,
+   "libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate": 38,
+   "libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate": 24,
+   "libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate": 32,
+   "libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate": 43,
+   "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate": 42
+  }
+ },
+ "bin_quota": {
+  "bin:camera_angle_deg|libero_10": {
+   "test_cases": {
+    "b0:=0": 77,
+    "b1:[0,11.66]": 77,
+    "b2:(11.66,27.01]": 72,
+    "b3:(27.01,43.55]": 68,
+    "b4:(43.55,59.74]": 63,
+    "b5:(59.74,76.2701]": 62
+   },
+   "test_share": {
+    "b0:=0": 0.1838,
+    "b1:[0,11.66]": 0.1838,
+    "b2:(11.66,27.01]": 0.1718,
+    "b3:(27.01,43.55]": 0.1623,
+    "b4:(43.55,59.74]": 0.1504,
+    "b5:(59.74,76.2701]": 0.148
+   },
+   "quota": {
+    "b0:=0": 76,
+    "b1:[0,11.66]": 76,
+    "b2:(11.66,27.01]": 72,
+    "b3:(27.01,43.55]": 68,
+    "b4:(43.55,59.74]": 63,
+    "b5:(59.74,76.2701]": 62
+   }
+  },
+  "bin:camera_angle_deg|libero_goal": {
+   "test_cases": {
+    "b0:=0": 78,
+    "b1:[0,11.66]": 64,
+    "b2:(11.66,27.01]": 68,
+    "b3:(27.01,43.55]": 67,
+    "b4:(43.55,59.74]": 63,
+    "b5:(59.74,76.2701]": 68
+   },
+   "test_share": {
+    "b0:=0": 0.1912,
+    "b1:[0,11.66]": 0.1569,
+    "b2:(11.66,27.01]": 0.1667,
+    "b3:(27.01,43.55]": 0.1642,
+    "b4:(43.55,59.74]": 0.1544,
+    "b5:(59.74,76.2701]": 0.1667
+   },
+   "quota": {
+    "b0:=0": 77,
+    "b1:[0,11.66]": 64,
+    "b2:(11.66,27.01]": 67,
+    "b3:(27.01,43.55]": 66,
+    "b4:(43.55,59.74]": 63,
+    "b5:(59.74,76.2701]": 67
+   }
+  },
+  "bin:camera_angle_deg|libero_object": {
+   "test_cases": {
+    "b0:=0": 82,
+    "b1:[0,11.66]": 66,
+    "b2:(11.66,27.01]": 57,
+    "b3:(27.01,43.55]": 61,
+    "b4:(43.55,59.74]": 67,
+    "b5:(59.74,76.2701]": 63
+   },
+   "test_share": {
+    "b0:=0": 0.2071,
+    "b1:[0,11.66]": 0.1667,
+    "b2:(11.66,27.01]": 0.1439,
+    "b3:(27.01,43.55]": 0.154,
+    "b4:(43.55,59.74]": 0.1692,
+    "b5:(59.74,76.2701]": 0.1591
+   },
+   "quota": {
+    "b0:=0": 81,
+    "b1:[0,11.66]": 65,
+    "b2:(11.66,27.01]": 57,
+    "b3:(27.01,43.55]": 61,
+    "b4:(43.55,59.74]": 66,
+    "b5:(59.74,76.2701]": 63
+   }
+  },
+  "bin:camera_angle_deg|libero_spatial": {
+   "test_cases": {
+    "b0:=0": 76,
+    "b1:[0,11.66]": 52,
+    "b2:(11.66,27.01]": 60,
+    "b3:(27.01,43.55]": 62,
+    "b4:(43.55,59.74]": 62,
+    "b5:(59.74,76.2701]": 64
+   },
+   "test_share": {
+    "b0:=0": 0.2021,
+    "b1:[0,11.66]": 0.1383,
+    "b2:(11.66,27.01]": 0.1596,
+    "b3:(27.01,43.55]": 0.1649,
+    "b4:(43.55,59.74]": 0.1649,
+    "b5:(59.74,76.2701]": 0.1702
+   },
+   "quota": {
+    "b0:=0": 75,
+    "b1:[0,11.66]": 52,
+    "b2:(11.66,27.01]": 60,
+    "b3:(27.01,43.55]": 62,
+    "b4:(43.55,59.74]": 62,
+    "b5:(59.74,76.2701]": 63
+   }
+  },
+  "bin:camera_distance_frac|libero_10": {
+   "test_cases": {
+    "b0:=0": 342,
+    "b1:[0,0.364]": 17,
+    "b2:(0.364,0.53]": 15,
+    "b3:(0.53,0.69]": 15,
+    "b4:(0.69,0.846]": 15,
+    "b5:(0.846,1]": 15
+   },
+   "test_share": {
+    "b0:=0": 0.8162,
+    "b1:[0,0.364]": 0.0406,
+    "b2:(0.364,0.53]": 0.0358,
+    "b3:(0.53,0.69]": 0.0358,
+    "b4:(0.69,0.846]": 0.0358,
+    "b5:(0.846,1]": 0.0358
+   },
+   "quota": {
+    "b0:=0": 340,
+    "b1:[0,0.364]": 17,
+    "b2:(0.364,0.53]": 15,
+    "b3:(0.53,0.69]": 15,
+    "b4:(0.69,0.846]": 15,
+    "b5:(0.846,1]": 15
+   }
+  },
+  "bin:camera_distance_frac|libero_goal": {
+   "test_cases": {
+    "b0:=0": 330,
+    "b1:[0,0.364]": 15,
+    "b2:(0.364,0.53]": 16,
+    "b3:(0.53,0.69]": 16,
+    "b4:(0.69,0.846]": 15,
+    "b5:(0.846,1]": 16
+   },
+   "test_share": {
+    "b0:=0": 0.8088,
+    "b1:[0,0.364]": 0.0368,
+    "b2:(0.364,0.53]": 0.0392,
+    "b3:(0.53,0.69]": 0.0392,
+    "b4:(0.69,0.846]": 0.0368,
+    "b5:(0.846,1]": 0.0392
+   },
+   "quota": {
+    "b0:=0": 326,
+    "b1:[0,0.364]": 15,
+    "b2:(0.364,0.53]": 16,
+    "b3:(0.53,0.69]": 16,
+    "b4:(0.69,0.846]": 15,
+    "b5:(0.846,1]": 16
+   }
+  },
+  "bin:camera_distance_frac|libero_object": {
+   "test_cases": {
+    "b0:=0": 314,
+    "b1:[0,0.364]": 18,
+    "b2:(0.364,0.53]": 17,
+    "b3:(0.53,0.69]": 16,
+    "b4:(0.69,0.846]": 15,
+    "b5:(0.846,1]": 16
+   },
+   "test_share": {
+    "b0:=0": 0.7929,
+    "b1:[0,0.364]": 0.0455,
+    "b2:(0.364,0.53]": 0.0429,
+    "b3:(0.53,0.69]": 0.0404,
+    "b4:(0.69,0.846]": 0.0379,
+    "b5:(0.846,1]": 0.0404
+   },
+   "quota": {
+    "b0:=0": 311,
+    "b1:[0,0.364]": 18,
+    "b2:(0.364,0.53]": 17,
+    "b3:(0.53,0.69]": 16,
+    "b4:(0.69,0.846]": 15,
+    "b5:(0.846,1]": 16
+   }
+  },
+  "bin:camera_distance_frac|libero_spatial": {
+   "test_cases": {
+    "b0:=0": 300,
+    "b1:[0,0.364]": 13,
+    "b2:(0.364,0.53]": 16,
+    "b3:(0.53,0.69]": 16,
+    "b4:(0.69,0.846]": 15,
+    "b5:(0.846,1]": 16
+   },
+   "test_share": {
+    "b0:=0": 0.7979,
+    "b1:[0,0.364]": 0.0346,
+    "b2:(0.364,0.53]": 0.0426,
+    "b3:(0.53,0.69]": 0.0426,
+    "b4:(0.69,0.846]": 0.0399,
+    "b5:(0.846,1]": 0.0426
+   },
+   "quota": {
+    "b0:=0": 298,
+    "b1:[0,0.364]": 13,
+    "b2:(0.364,0.53]": 16,
+    "b3:(0.53,0.69]": 16,
+    "b4:(0.69,0.846]": 15,
+    "b5:(0.846,1]": 16
+   }
+  },
+  "bin:language_edit|libero_10": {
+   "test_cases": {
+    "b0:[0.08,0.3895]": 121,
+    "b1:(0.3895,0.4942]": 59,
+    "b2:(0.4942,0.5847]": 61,
+    "b3:(0.5847,0.6591]": 71,
+    "b4:(0.6591,0.840909]": 71
+   },
+   "test_share": {
+    "b0:[0.08,0.3895]": 0.3159,
+    "b1:(0.3895,0.4942]": 0.154,
+    "b2:(0.4942,0.5847]": 0.1593,
+    "b3:(0.5847,0.6591]": 0.1854,
+    "b4:(0.6591,0.840909]": 0.1854
+   },
+   "quota": {
+    "b0:[0.08,0.3895]": 121,
+    "b1:(0.3895,0.4942]": 59,
+    "b2:(0.4942,0.5847]": 61,
+    "b3:(0.5847,0.6591]": 71,
+    "b4:(0.6591,0.840909]": 71
+   }
+  },
+  "bin:language_edit|libero_goal": {
+   "test_cases": {
+    "b0:[0.08,0.3895]": 41,
+    "b1:(0.3895,0.4942]": 51,
+    "b2:(0.4942,0.5847]": 78,
+    "b3:(0.5847,0.6591]": 82,
+    "b4:(0.6591,0.840909]": 158
+   },
+   "test_share": {
+    "b0:[0.08,0.3895]": 0.1,
+    "b1:(0.3895,0.4942]": 0.1244,
+    "b2:(0.4942,0.5847]": 0.1902,
+    "b3:(0.5847,0.6591]": 0.2,
+    "b4:(0.6591,0.840909]": 0.3854
+   },
+   "quota": {
+    "b0:[0.08,0.3895]": 41,
+    "b1:(0.3895,0.4942]": 51,
+    "b2:(0.4942,0.5847]": 77,
+    "b3:(0.5847,0.6591]": 81,
+    "b4:(0.6591,0.840909]": 157
+   }
+  },
+  "bin:language_edit|libero_object": {
+   "test_cases": {
+    "b0:[0.08,0.3895]": 87,
+    "b1:(0.3895,0.4942]": 71,
+    "b2:(0.4942,0.5847]": 78,
+    "b3:(0.5847,0.6591]": 73,
+    "b4:(0.6591,0.840909]": 45
+   },
+   "test_share": {
+    "b0:[0.08,0.3895]": 0.2458,
+    "b1:(0.3895,0.4942]": 0.2006,
+    "b2:(0.4942,0.5847]": 0.2203,
+    "b3:(0.5847,0.6591]": 0.2062,
+    "b4:(0.6591,0.840909]": 0.1271
+   },
+   "quota": {
+    "b0:[0.08,0.3895]": 86,
+    "b1:(0.3895,0.4942]": 71,
+    "b2:(0.4942,0.5847]": 78,
+    "b3:(0.5847,0.6591]": 73,
+    "b4:(0.6591,0.840909]": 45
+   }
+  },
+  "bin:language_edit|libero_spatial": {
+   "test_cases": {
+    "b0:[0.08,0.3895]": 60,
+    "b1:(0.3895,0.4942]": 125,
+    "b2:(0.4942,0.5847]": 90,
+    "b3:(0.5847,0.6591]": 83,
+    "b4:(0.6591,0.840909]": 32
+   },
+   "test_share": {
+    "b0:[0.08,0.3895]": 0.1538,
+    "b1:(0.3895,0.4942]": 0.3205,
+    "b2:(0.4942,0.5847]": 0.2308,
+    "b3:(0.5847,0.6591]": 0.2128,
+    "b4:(0.6591,0.840909]": 0.0821
+   },
+   "quota": {
+    "b0:[0.08,0.3895]": 60,
+    "b1:(0.3895,0.4942]": 125,
+    "b2:(0.4942,0.5847]": 90,
+    "b3:(0.5847,0.6591]": 83,
+    "b4:(0.6591,0.840909]": 32
+   }
+  },
+  "bin:language_jaccard_dist|libero_10": {
+   "test_cases": {
+    "b0:[0.0769231,0.4706]": 125,
+    "b1:(0.4706,0.5882]": 69,
+    "b2:(0.5882,0.7]": 52,
+    "b3:(0.7,0.8235]": 62,
+    "b4:(0.8235,0.975]": 75
+   },
+   "test_share": {
+    "b0:[0.0769231,0.4706]": 0.3264,
+    "b1:(0.4706,0.5882]": 0.1802,
+    "b2:(0.5882,0.7]": 0.1358,
+    "b3:(0.7,0.8235]": 0.1619,
+    "b4:(0.8235,0.975]": 0.1958
+   },
+   "quota": {
+    "b0:[0.0769231,0.4706]": 125,
+    "b1:(0.4706,0.5882]": 69,
+    "b2:(0.5882,0.7]": 52,
+    "b3:(0.7,0.8235]": 62,
+    "b4:(0.8235,0.975]": 75
+   }
+  },
+  "bin:language_jaccard_dist|libero_goal": {
+   "test_cases": {
+    "b0:[0.0769231,0.4706]": 23,
+    "b1:(0.4706,0.5882]": 88,
+    "b2:(0.5882,0.7]": 90,
+    "b3:(0.7,0.8235]": 83,
+    "b4:(0.8235,0.975]": 126
+   },
+   "test_share": {
+    "b0:[0.0769231,0.4706]": 0.0561,
+    "b1:(0.4706,0.5882]": 0.2146,
+    "b2:(0.5882,0.7]": 0.2195,
+    "b3:(0.7,0.8235]": 0.2024,
+    "b4:(0.8235,0.975]": 0.3073
+   },
+   "quota": {
+    "b0:[0.0769231,0.4706]": 23,
+    "b1:(0.4706,0.5882]": 87,
+    "b2:(0.5882,0.7]": 89,
+    "b3:(0.7,0.8235]": 83,
+    "b4:(0.8235,0.975]": 125
+   }
+  },
+  "bin:language_jaccard_dist|libero_object": {
+   "test_cases": {
+    "b0:[0.0769231,0.4706]": 122,
+    "b1:(0.4706,0.5882]": 63,
+    "b2:(0.5882,0.7]": 81,
+    "b3:(0.7,0.8235]": 58,
+    "b4:(0.8235,0.975]": 30
+   },
+   "test_share": {
+    "b0:[0.0769231,0.4706]": 0.3446,
+    "b1:(0.4706,0.5882]": 0.178,
+    "b2:(0.5882,0.7]": 0.2288,
+    "b3:(0.7,0.8235]": 0.1638,
+    "b4:(0.8235,0.975]": 0.0847
+   },
+   "quota": {
+    "b0:[0.0769231,0.4706]": 121,
+    "b1:(0.4706,0.5882]": 63,
+    "b2:(0.5882,0.7]": 81,
+    "b3:(0.7,0.8235]": 58,
+    "b4:(0.8235,0.975]": 30
+   }
+  },
+  "bin:language_jaccard_dist|libero_spatial": {
+   "test_cases": {
+    "b0:[0.0769231,0.4706]": 40,
+    "b1:(0.4706,0.5882]": 86,
+    "b2:(0.5882,0.7]": 89,
+    "b3:(0.7,0.8235]": 114,
+    "b4:(0.8235,0.975]": 61
+   },
+   "test_share": {
+    "b0:[0.0769231,0.4706]": 0.1026,
+    "b1:(0.4706,0.5882]": 0.2205,
+    "b2:(0.5882,0.7]": 0.2282,
+    "b3:(0.7,0.8235]": 0.2923,
+    "b4:(0.8235,0.975]": 0.1564
+   },
+   "quota": {
+    "b0:[0.0769231,0.4706]": 40,
+    "b1:(0.4706,0.5882]": 86,
+    "b2:(0.5882,0.7]": 89,
+    "b3:(0.7,0.8235]": 114,
+    "b4:(0.8235,0.975]": 61
+   }
+  },
+  "bin:layout_magnitude|libero_10": {
+   "test_cases": {
+    "displacement:b0:[0.625413,2.732]": 52,
+    "displacement:b1:(2.732,3.957]": 50,
+    "displacement:b2:(3.957,8.814]": 34,
+    "displacement:b3:(8.814,33.29]": 3,
+    "distractor:=1": 16,
+    "distractor:=2": 29,
+    "distractor:=3": 40,
+    "distractor:=4": 42,
+    "distractor:=5": 46
+   },
+   "test_share": {
+    "displacement:b0:[0.625413,2.732]": 0.1667,
+    "displacement:b1:(2.732,3.957]": 0.1603,
+    "displacement:b2:(3.957,8.814]": 0.109,
+    "displacement:b3:(8.814,33.29]": 0.0096,
+    "distractor:=1": 0.0513,
+    "distractor:=2": 0.0929,
+    "distractor:=3": 0.1282,
+    "distractor:=4": 0.1346,
+    "distractor:=5": 0.1474
+   },
+   "quota": {
+    "displacement:b0:[0.625413,2.732]": 51,
+    "displacement:b1:(2.732,3.957]": 50,
+    "displacement:b2:(3.957,8.814]": 34,
+    "displacement:b3:(8.814,33.29]": 3,
+    "distractor:=1": 16,
+    "distractor:=2": 29,
+    "distractor:=3": 40,
+    "distractor:=4": 42,
+    "distractor:=5": 46
+   }
+  },
+  "bin:layout_magnitude|libero_goal": {
+   "test_cases": {
+    "displacement:b3:(8.814,33.29]": 46,
+    "displacement:b4:(33.29,44.7195]": 139,
+    "distractor:=1": 34,
+    "distractor:=2": 43,
+    "distractor:=3": 51,
+    "distractor:=4": 52,
+    "distractor:=5": 60
+   },
+   "test_share": {
+    "displacement:b3:(8.814,33.29]": 0.1082,
+    "displacement:b4:(33.29,44.7195]": 0.3271,
+    "distractor:=1": 0.08,
+    "distractor:=2": 0.1012,
+    "distractor:=3": 0.12,
+    "distractor:=4": 0.1224,
+    "distractor:=5": 0.1412
+   },
+   "quota": {
+    "displacement:b3:(8.814,33.29]": 46,
+    "displacement:b4:(33.29,44.7195]": 138,
+    "distractor:=1": 34,
+    "distractor:=2": 43,
+    "distractor:=3": 51,
+    "distractor:=4": 52,
+    "distractor:=5": 59
+   }
+  },
+  "bin:layout_magnitude|libero_object": {
+   "test_cases": {
+    "displacement:b0:[0.625413,2.732]": 13,
+    "displacement:b1:(2.732,3.957]": 27,
+    "displacement:b2:(3.957,8.814]": 65,
+    "displacement:b3:(8.814,33.29]": 90,
+    "distractor:=1": 30,
+    "distractor:=2": 40,
+    "distractor:=3": 45,
+    "distractor:=4": 42,
+    "distractor:=5": 51
+   },
+   "test_share": {
+    "displacement:b0:[0.625413,2.732]": 0.0323,
+    "displacement:b1:(2.732,3.957]": 0.067,
+    "displacement:b2:(3.957,8.814]": 0.1613,
+    "displacement:b3:(8.814,33.29]": 0.2233,
+    "distractor:=1": 0.0744,
+    "distractor:=2": 0.0993,
+    "distractor:=3": 0.1117,
+    "distractor:=4": 0.1042,
+    "distractor:=5": 0.1266
+   },
+   "quota": {
+    "displacement:b0:[0.625413,2.732]": 13,
+    "displacement:b1:(2.732,3.957]": 27,
+    "displacement:b2:(3.957,8.814]": 64,
+    "displacement:b3:(8.814,33.29]": 89,
+    "distractor:=1": 30,
+    "distractor:=2": 40,
+    "distractor:=3": 45,
+    "distractor:=4": 42,
+    "distractor:=5": 51
+   }
+  },
+  "bin:layout_magnitude|libero_spatial": {
+   "test_cases": {
+    "displacement:b0:[0.625413,2.732]": 75,
+    "displacement:b1:(2.732,3.957]": 62,
+    "displacement:b2:(3.957,8.814]": 40,
+    "distractor:=1": 26,
+    "distractor:=2": 39,
+    "distractor:=3": 44,
+    "distractor:=4": 49,
+    "distractor:=5": 50
+   },
+   "test_share": {
+    "displacement:b0:[0.625413,2.732]": 0.1948,
+    "displacement:b1:(2.732,3.957]": 0.161,
+    "displacement:b2:(3.957,8.814]": 0.1039,
+    "distractor:=1": 0.0675,
+    "distractor:=2": 0.1013,
+    "distractor:=3": 0.1143,
+    "distractor:=4": 0.1273,
+    "distractor:=5": 0.1299
+   },
+   "quota": {
+    "displacement:b0:[0.625413,2.732]": 75,
+    "displacement:b1:(2.732,3.957]": 62,
+    "displacement:b2:(3.957,8.814]": 40,
+    "distractor:=1": 26,
+    "distractor:=2": 39,
+    "distractor:=3": 44,
+    "distractor:=4": 49,
+    "distractor:=5": 50
+   }
+  },
+  "bin:light_change|libero_10": {
+   "test_cases": {
+    "b0:[0.1,0.5]": 27,
+    "b1:(0.5,0.7]": 55,
+    "b2:(0.7,0.8]": 46,
+    "b3:(0.8,1.1]": 104,
+    "b4:(1.1,1.5]": 42
+   },
+   "test_share": {
+    "b0:[0.1,0.5]": 0.0985,
+    "b1:(0.5,0.7]": 0.2007,
+    "b2:(0.7,0.8]": 0.1679,
+    "b3:(0.8,1.1]": 0.3796,
+    "b4:(1.1,1.5]": 0.1533
+   },
+   "quota": {
+    "b0:[0.1,0.5]": 27,
+    "b1:(0.5,0.7]": 55,
+    "b2:(0.7,0.8]": 46,
+    "b3:(0.8,1.1]": 103,
+    "b4:(1.1,1.5]": 42
+   }
+  },
+  "bin:light_change|libero_goal": {
+   "test_cases": {
+    "b0:[0.1,0.5]": 80,
+    "b1:(0.5,0.7]": 60,
+    "b2:(0.7,0.8]": 42,
+    "b3:(0.8,1.1]": 59,
+    "b4:(1.1,1.5]": 38
+   },
+   "test_share": {
+    "b0:[0.1,0.5]": 0.2867,
+    "b1:(0.5,0.7]": 0.2151,
+    "b2:(0.7,0.8]": 0.1505,
+    "b3:(0.8,1.1]": 0.2115,
+    "b4:(1.1,1.5]": 0.1362
+   },
+   "quota": {
+    "b0:[0.1,0.5]": 79,
+    "b1:(0.5,0.7]": 60,
+    "b2:(0.7,0.8]": 42,
+    "b3:(0.8,1.1]": 59,
+    "b4:(1.1,1.5]": 38
+   }
+  },
+  "bin:light_change|libero_object": {
+   "test_cases": {
+    "b0:[0.1,0.5]": 101,
+    "b1:(0.5,0.7]": 26,
+    "b2:(0.7,0.8]": 57,
+    "b3:(0.8,1.1]": 56,
+    "b4:(1.1,1.5]": 57
+   },
+   "test_share": {
+    "b0:[0.1,0.5]": 0.3401,
+    "b1:(0.5,0.7]": 0.0875,
+    "b2:(0.7,0.8]": 0.1919,
+    "b3:(0.8,1.1]": 0.1886,
+    "b4:(1.1,1.5]": 0.1919
+   },
+   "quota": {
+    "b0:[0.1,0.5]": 100,
+    "b1:(0.5,0.7]": 26,
+    "b2:(0.7,0.8]": 57,
+    "b3:(0.8,1.1]": 56,
+    "b4:(1.1,1.5]": 57
+   }
+  },
+  "bin:light_change|libero_spatial": {
+   "test_cases": {
+    "b0:[0.1,0.5]": 102,
+    "b1:(0.5,0.7]": 41,
+    "b2:(0.7,0.8]": 51,
+    "b3:(0.8,1.1]": 52,
+    "b4:(1.1,1.5]": 46
+   },
+   "test_share": {
+    "b0:[0.1,0.5]": 0.3493,
+    "b1:(0.5,0.7]": 0.1404,
+    "b2:(0.7,0.8]": 0.1747,
+    "b3:(0.8,1.1]": 0.1781,
+    "b4:(1.1,1.5]": 0.1575
+   },
+   "quota": {
+    "b0:[0.1,0.5]": 101,
+    "b1:(0.5,0.7]": 41,
+    "b2:(0.7,0.8]": 51,
+    "b3:(0.8,1.1]": 52,
+    "b4:(1.1,1.5]": 46
+   }
+  },
+  "bin:noise_severity|libero_10": {
+   "test_cases": {
+    "b0:[1,3]": 123,
+    "b1:(3,5]": 94,
+    "b2:(5,7]": 91,
+    "b3:(7,9]": 95,
+    "b4:(9,10]": 46
+   },
+   "test_share": {
+    "b0:[1,3]": 0.2739,
+    "b1:(3,5]": 0.2094,
+    "b2:(5,7]": 0.2027,
+    "b3:(7,9]": 0.2116,
+    "b4:(9,10]": 0.1024
+   },
+   "quota": {
+    "b0:[1,3]": 122,
+    "b1:(3,5]": 93,
+    "b2:(5,7]": 90,
+    "b3:(7,9]": 94,
+    "b4:(9,10]": 46
+   }
+  },
+  "bin:noise_severity|libero_goal": {
+   "test_cases": {
+    "b0:[1,3]": 81,
+    "b1:(3,5]": 77,
+    "b2:(5,7]": 89,
+    "b3:(7,9]": 89,
+    "b4:(9,10]": 43
+   },
+   "test_share": {
+    "b0:[1,3]": 0.2137,
+    "b1:(3,5]": 0.2032,
+    "b2:(5,7]": 0.2348,
+    "b3:(7,9]": 0.2348,
+    "b4:(9,10]": 0.1135
+   },
+   "quota": {
+    "b0:[1,3]": 81,
+    "b1:(3,5]": 77,
+    "b2:(5,7]": 89,
+    "b3:(7,9]": 89,
+    "b4:(9,10]": 43
+   }
+  },
+  "bin:noise_severity|libero_object": {
+   "test_cases": {
+    "b0:[1,3]": 92,
+    "b1:(3,5]": 95,
+    "b2:(5,7]": 99,
+    "b3:(7,9]": 93,
+    "b4:(9,10]": 43
+   },
+   "test_share": {
+    "b0:[1,3]": 0.218,
+    "b1:(3,5]": 0.2251,
+    "b2:(5,7]": 0.2346,
+    "b3:(7,9]": 0.2204,
+    "b4:(9,10]": 0.1019
+   },
+   "quota": {
+    "b0:[1,3]": 92,
+    "b1:(3,5]": 95,
+    "b2:(5,7]": 99,
+    "b3:(7,9]": 93,
+    "b4:(9,10]": 43
+   }
+  },
+  "bin:noise_severity|libero_spatial": {
+   "test_cases": {
+    "b0:[1,3]": 52,
+    "b1:(3,5]": 69,
+    "b2:(5,7]": 88,
+    "b3:(7,9]": 94,
+    "b4:(9,10]": 48
+   },
+   "test_share": {
+    "b0:[1,3]": 0.1481,
+    "b1:(3,5]": 0.1966,
+    "b2:(5,7]": 0.2507,
+    "b3:(7,9]": 0.2678,
+    "b4:(9,10]": 0.1368
+   },
+   "quota": {
+    "b0:[1,3]": 52,
+    "b1:(3,5]": 69,
+    "b2:(5,7]": 88,
+    "b3:(7,9]": 94,
+    "b4:(9,10]": 48
+   }
+  },
+  "bin:robot_offset_rad|libero_10": {
+   "test_cases": {
+    "=0.1": 45,
+    "=0.2": 73,
+    "=0.3": 87,
+    "=0.4": 98,
+    "=0.5": 90
+   },
+   "test_share": {
+    "=0.1": 0.1145,
+    "=0.2": 0.1858,
+    "=0.3": 0.2214,
+    "=0.4": 0.2494,
+    "=0.5": 0.229
+   },
+   "quota": {
+    "=0.1": 45,
+    "=0.2": 73,
+    "=0.3": 87,
+    "=0.4": 98,
+    "=0.5": 90
+   }
+  },
+  "bin:robot_offset_rad|libero_goal": {
+   "test_cases": {
+    "=0.1": 51,
+    "=0.2": 86,
+    "=0.3": 94,
+    "=0.4": 83,
+    "=0.5": 95
+   },
+   "test_share": {
+    "=0.1": 0.1247,
+    "=0.2": 0.2103,
+    "=0.3": 0.2298,
+    "=0.4": 0.2029,
+    "=0.5": 0.2323
+   },
+   "quota": {
+    "=0.1": 51,
+    "=0.2": 86,
+    "=0.3": 94,
+    "=0.4": 83,
+    "=0.5": 94
+   }
+  },
+  "bin:robot_offset_rad|libero_object": {
+   "test_cases": {
+    "=0.1": 34,
+    "=0.2": 77,
+    "=0.3": 92,
+    "=0.4": 98,
+    "=0.5": 97
+   },
+   "test_share": {
+    "=0.1": 0.0854,
+    "=0.2": 0.1935,
+    "=0.3": 0.2312,
+    "=0.4": 0.2462,
+    "=0.5": 0.2437
+   },
+   "quota": {
+    "=0.1": 34,
+    "=0.2": 77,
+    "=0.3": 92,
+    "=0.4": 97,
+    "=0.5": 97
+   }
+  },
+  "bin:robot_offset_rad|libero_spatial": {
+   "test_cases": {
+    "=0.1": 26,
+    "=0.2": 71,
+    "=0.3": 77,
+    "=0.4": 87,
+    "=0.5": 89
+   },
+   "test_share": {
+    "=0.1": 0.0743,
+    "=0.2": 0.2029,
+    "=0.3": 0.22,
+    "=0.4": 0.2486,
+    "=0.5": 0.2543
+   },
+   "quota": {
+    "=0.1": 26,
+    "=0.2": 71,
+    "=0.3": 77,
+    "=0.4": 87,
+    "=0.5": 89
+   }
+  },
+  "cat:background_family|libero_10": {
+   "test_cases": {
+    "Bricks": 13,
+    "CliffDesert": 40,
+    "FabricCanvas": 11,
+    "FabricCarpet": 7,
+    "FabricCarpetFine": 1,
+    "FabricCarpetPatchy": 2,
+    "FabricCashmere": 3,
+    "FabricCotton": 8,
+    "FabricCottonBroadCloth": 1,
+    "FabricCottonTwill": 1,
+    "FabricCreasesWrinkles": 1,
+    "FabricDenim": 12,
+    "FabricFleece": 7,
+    "FabricLeather": 4,
+    "FabricLeatherBlack": 6,
+    "FabricLeatherCrocodile": 8,
+    "FabricLeatherRed": 2,
+    "FabricLeatherWhite": 3,
+    "FabricLinen": 5,
+    "FabricModeledCotton": 2,
+    "martin": 13,
+    "seamless": 139
+   },
+   "test_share": {
+    "Bricks": 0.045,
+    "CliffDesert": 0.1384,
+    "FabricCanvas": 0.0381,
+    "FabricCarpet": 0.0242,
+    "FabricCarpetFine": 0.0035,
+    "FabricCarpetPatchy": 0.0069,
+    "FabricCashmere": 0.0104,
+    "FabricCotton": 0.0277,
+    "FabricCottonBroadCloth": 0.0035,
+    "FabricCottonTwill": 0.0035,
+    "FabricCreasesWrinkles": 0.0035,
+    "FabricDenim": 0.0415,
+    "FabricFleece": 0.0242,
+    "FabricLeather": 0.0138,
+    "FabricLeatherBlack": 0.0208,
+    "FabricLeatherCrocodile": 0.0277,
+    "FabricLeatherRed": 0.0069,
+    "FabricLeatherWhite": 0.0104,
+    "FabricLinen": 0.0173,
+    "FabricModeledCotton": 0.0069,
+    "martin": 0.045,
+    "seamless": 0.481
+   },
+   "quota": {
+    "Bricks": 13,
+    "CliffDesert": 40,
+    "FabricCanvas": 11,
+    "FabricCarpet": 7,
+    "FabricCarpetFine": 1,
+    "FabricCarpetPatchy": 2,
+    "FabricCashmere": 3,
+    "FabricCotton": 8,
+    "FabricCottonBroadCloth": 1,
+    "FabricCottonTwill": 1,
+    "FabricCreasesWrinkles": 1,
+    "FabricDenim": 12,
+    "FabricFleece": 7,
+    "FabricLeather": 4,
+    "FabricLeatherBlack": 6,
+    "FabricLeatherCrocodile": 8,
+    "FabricLeatherRed": 2,
+    "FabricLeatherWhite": 3,
+    "FabricLinen": 5,
+    "FabricModeledCotton": 2,
+    "martin": 13,
+    "seamless": 139
+   }
+  },
+  "cat:background_family|libero_goal": {
+   "test_cases": {
+    "Bricks": 25,
+    "CarbonFiber": 1,
+    "CardboardPlain": 2,
+    "CardboardPleated": 1,
+    "CardboardPleatedWrinkled": 6,
+    "CliffDesert": 77,
+    "Cobblestone": 17,
+    "FabricCanvas": 6,
+    "FabricCarpet": 5,
+    "FabricCarpetFine": 1,
+    "FabricCarpetPatchy": 1,
+    "FabricCashmere": 3,
+    "FabricCotton": 7,
+    "FabricCottonBroadCloth": 2,
+    "FabricCottonTwill": 3,
+    "FabricCreasesWrinkles": 1,
+    "FabricDenim": 13,
+    "FabricFleece": 8,
+    "FabricLeather": 4,
+    "FabricLeatherBlack": 5,
+    "FabricLeatherCrocodile": 11,
+    "FabricLeatherRed": 4,
+    "FabricLeatherWhite": 2,
+    "FabricLinen": 6,
+    "FabricModeledCotton": 2,
+    "FabricModeledDenim": 3,
+    "FabricModeledLinen": 1,
+    "FabricModeledNylon": 4,
+    "FabricModeledPolyester": 1,
+    "FabricModeledWool": 2,
+    "FabricMuslin": 2,
+    "FabricPolyester": 10,
+    "FabricRope": 3,
+    "FabricString": 10,
+    "FabricSuedeFine": 2,
+    "FabricTarpPlastic": 1,
+    "FabricTowel": 2,
+    "FabricWeaveZigZag": 1,
+    "FabricWicker": 6,
+    "FabricWool": 1,
+    "Marble": 3,
+    "Tiles": 4,
+    "WoodFine": 12
+   },
+   "test_share": {
+    "Bricks": 0.089,
+    "CarbonFiber": 0.0036,
+    "CardboardPlain": 0.0071,
+    "CardboardPleated": 0.0036,
+    "CardboardPleatedWrinkled": 0.0214,
+    "CliffDesert": 0.274,
+    "Cobblestone": 0.0605,
+    "FabricCanvas": 0.0214,
+    "FabricCarpet": 0.0178,
+    "FabricCarpetFine": 0.0036,
+    "FabricCarpetPatchy": 0.0036,
+    "FabricCashmere": 0.0107,
+    "FabricCotton": 0.0249,
+    "FabricCottonBroadCloth": 0.0071,
+    "FabricCottonTwill": 0.0107,
+    "FabricCreasesWrinkles": 0.0036,
+    "FabricDenim": 0.0463,
+    "FabricFleece": 0.0285,
+    "FabricLeather": 0.0142,
+    "FabricLeatherBlack": 0.0178,
+    "FabricLeatherCrocodile": 0.0391,
+    "FabricLeatherRed": 0.0142,
+    "FabricLeatherWhite": 0.0071,
+    "FabricLinen": 0.0214,
+    "FabricModeledCotton": 0.0071,
+    "FabricModeledDenim": 0.0107,
+    "FabricModeledLinen": 0.0036,
+    "FabricModeledNylon": 0.0142,
+    "FabricModeledPolyester": 0.0036,
+    "FabricModeledWool": 0.0071,
+    "FabricMuslin": 0.0071,
+    "FabricPolyester": 0.0356,
+    "FabricRope": 0.0107,
+    "FabricString": 0.0356,
+    "FabricSuedeFine": 0.0071,
+    "FabricTarpPlastic": 0.0036,
+    "FabricTowel": 0.0071,
+    "FabricWeaveZigZag": 0.0036,
+    "FabricWicker": 0.0214,
+    "FabricWool": 0.0036,
+    "Marble": 0.0107,
+    "Tiles": 0.0142,
+    "WoodFine": 0.0427
+   },
+   "quota": {
+    "Bricks": 25,
+    "CarbonFiber": 1,
+    "CardboardPlain": 2,
+    "CardboardPleated": 1,
+    "CardboardPleatedWrinkled": 6,
+    "CliffDesert": 77,
+    "Cobblestone": 17,
+    "FabricCanvas": 6,
+    "FabricCarpet": 5,
+    "FabricCarpetFine": 1,
+    "FabricCarpetPatchy": 1,
+    "FabricCashmere": 3,
+    "FabricCotton": 7,
+    "FabricCottonBroadCloth": 2,
+    "FabricCottonTwill": 3,
+    "FabricCreasesWrinkles": 1,
+    "FabricDenim": 13,
+    "FabricFleece": 8,
+    "FabricLeather": 4,
+    "FabricLeatherBlack": 5,
+    "FabricLeatherCrocodile": 11,
+    "FabricLeatherRed": 4,
+    "FabricLeatherWhite": 2,
+    "FabricLinen": 6,
+    "FabricModeledCotton": 2,
+    "FabricModeledDenim": 3,
+    "FabricModeledLinen": 1,
+    "FabricModeledNylon": 4,
+    "FabricModeledPolyester": 1,
+    "FabricModeledWool": 2,
+    "FabricMuslin": 2,
+    "FabricPolyester": 10,
+    "FabricRope": 3,
+    "FabricString": 10,
+    "FabricSuedeFine": 2,
+    "FabricTarpPlastic": 1,
+    "FabricTowel": 2,
+    "FabricWeaveZigZag": 1,
+    "FabricWicker": 6,
+    "FabricWool": 1,
+    "Marble": 3,
+    "Tiles": 4,
+    "WoodFine": 12
+   }
+  },
+  "cat:background_family|libero_object": {
+   "test_cases": {
+    "CarbonFiber": 2,
+    "CardboardPlain": 4,
+    "CardboardPleated": 8,
+    "CardboardPleatedWrinkled": 6,
+    "FabricCanvas": 12,
+    "FabricCarpet": 6,
+    "FabricCarpetFine": 2,
+    "FabricCarpetPatchy": 1,
+    "FabricCashmere": 4,
+    "FabricCotton": 9,
+    "FabricCottonBroadCloth": 2,
+    "FabricCottonTwill": 3,
+    "FabricCreasesWrinkles": 2,
+    "FabricDenim": 10,
+    "FabricFleece": 5,
+    "FabricLeatherBlack": 6,
+    "FabricLeatherCrocodile": 4,
+    "FabricLeatherRed": 1,
+    "FabricLeatherWhite": 1,
+    "FabricLinen": 1,
+    "FabricModeledCotton": 2,
+    "FabricModeledDenim": 2,
+    "FabricModeledLinen": 2,
+    "FabricPolyester": 7,
+    "FabricRope": 2,
+    "FabricString": 3,
+    "FabricSuedeFine": 4,
+    "FabricSuedePatchy": 1,
+    "FabricTarpPlastic": 7,
+    "FabricWeaveCouch": 2,
+    "FabricWeaveRug": 4,
+    "FabricWeaveWooly": 6,
+    "FabricWeaveZigZag": 4,
+    "FabricWicker": 4,
+    "FabricWool": 3,
+    "brick-disp": 9,
+    "brown-ceramic": 9,
+    "cliffde-ao": 15,
+    "cobble": 16,
+    "dapper": 10,
+    "dark": 15,
+    "gray": 3,
+    "light": 1,
+    "light-gray": 3,
+    "marble": 10,
+    "marble-gloss": 1,
+    "rustic": 6,
+    "white-marble": 5,
+    "wood-plank": 3
+   },
+   "test_share": {
+    "CarbonFiber": 0.0081,
+    "CardboardPlain": 0.0161,
+    "CardboardPleated": 0.0323,
+    "CardboardPleatedWrinkled": 0.0242,
+    "FabricCanvas": 0.0484,
+    "FabricCarpet": 0.0242,
+    "FabricCarpetFine": 0.0081,
+    "FabricCarpetPatchy": 0.004,
+    "FabricCashmere": 0.0161,
+    "FabricCotton": 0.0363,
+    "FabricCottonBroadCloth": 0.0081,
+    "FabricCottonTwill": 0.0121,
+    "FabricCreasesWrinkles": 0.0081,
+    "FabricDenim": 0.0403,
+    "FabricFleece": 0.0202,
+    "FabricLeatherBlack": 0.0242,
+    "FabricLeatherCrocodile": 0.0161,
+    "FabricLeatherRed": 0.004,
+    "FabricLeatherWhite": 0.004,
+    "FabricLinen": 0.004,
+    "FabricModeledCotton": 0.0081,
+    "FabricModeledDenim": 0.0081,
+    "FabricModeledLinen": 0.0081,
+    "FabricPolyester": 0.0282,
+    "FabricRope": 0.0081,
+    "FabricString": 0.0121,
+    "FabricSuedeFine": 0.0161,
+    "FabricSuedePatchy": 0.004,
+    "FabricTarpPlastic": 0.0282,
+    "FabricWeaveCouch": 0.0081,
+    "FabricWeaveRug": 0.0161,
+    "FabricWeaveWooly": 0.0242,
+    "FabricWeaveZigZag": 0.0161,
+    "FabricWicker": 0.0161,
+    "FabricWool": 0.0121,
+    "brick-disp": 0.0363,
+    "brown-ceramic": 0.0363,
+    "cliffde-ao": 0.0605,
+    "cobble": 0.0645,
+    "dapper": 0.0403,
+    "dark": 0.0605,
+    "gray": 0.0121,
+    "light": 0.004,
+    "light-gray": 0.0121,
+    "marble": 0.0403,
+    "marble-gloss": 0.004,
+    "rustic": 0.0242,
+    "white-marble": 0.0202,
+    "wood-plank": 0.0121
+   },
+   "quota": {
+    "CarbonFiber": 2,
+    "CardboardPlain": 4,
+    "CardboardPleated": 8,
+    "CardboardPleatedWrinkled": 6,
+    "FabricCanvas": 12,
+    "FabricCarpet": 6,
+    "FabricCarpetFine": 2,
+    "FabricCarpetPatchy": 1,
+    "FabricCashmere": 4,
+    "FabricCotton": 9,
+    "FabricCottonBroadCloth": 2,
+    "FabricCottonTwill": 3,
+    "FabricCreasesWrinkles": 2,
+    "FabricDenim": 10,
+    "FabricFleece": 5,
+    "FabricLeatherBlack": 6,
+    "FabricLeatherCrocodile": 4,
+    "FabricLeatherRed": 1,
+    "FabricLeatherWhite": 1,
+    "FabricLinen": 1,
+    "FabricModeledCotton": 2,
+    "FabricModeledDenim": 2,
+    "FabricModeledLinen": 2,
+    "FabricPolyester": 7,
+    "FabricRope": 2,
+    "FabricString": 3,
+    "FabricSuedeFine": 4,
+    "FabricSuedePatchy": 1,
+    "FabricTarpPlastic": 7,
+    "FabricWeaveCouch": 2,
+    "FabricWeaveRug": 4,
+    "FabricWeaveWooly": 6,
+    "FabricWeaveZigZag": 4,
+    "FabricWicker": 4,
+    "FabricWool": 3,
+    "brick-disp": 9,
+    "brown-ceramic": 9,
+    "cliffde-ao": 15,
+    "cobble": 16,
+    "dapper": 10,
+    "dark": 15,
+    "gray": 3,
+    "light": 1,
+    "light-gray": 3,
+    "marble": 10,
+    "marble-gloss": 1,
+    "rustic": 6,
+    "white-marble": 5,
+    "wood-plank": 3
+   }
+  },
+  "cat:background_family|libero_spatial": {
+   "test_cases": {
+    "Bricks": 25,
+    "CarbonFiber": 2,
+    "CardboardPlain": 7,
+    "CardboardPleated": 6,
+    "CardboardPleatedWrinkled": 2,
+    "CliffDesert": 47,
+    "Cobblestone": 26,
+    "FabricCanvas": 5,
+    "FabricCarpet": 4,
+    "FabricCashmere": 1,
+    "FabricCotton": 2,
+    "FabricCottonBroadCloth": 2,
+    "FabricCottonTwill": 3,
+    "FabricCreasesWrinkles": 1,
+    "FabricDenim": 10,
+    "FabricFleece": 6,
+    "FabricLeather": 2,
+    "FabricLeatherBlack": 2,
+    "FabricLeatherCrocodile": 2,
+    "FabricLinen": 6,
+    "FabricModeledCotton": 2,
+    "FabricModeledDenim": 4,
+    "FabricModeledLinen": 3,
+    "FabricModeledNylon": 4,
+    "FabricModeledPolyester": 1,
+    "FabricModeledWool": 4,
+    "FabricMuslin": 1,
+    "FabricPolyester": 3,
+    "FabricRope": 1,
+    "FabricString": 4,
+    "FabricSuedeFine": 3,
+    "FabricSuedePatchy": 1,
+    "FabricTarpPlastic": 3,
+    "FabricTowel": 5,
+    "FabricWeaveCouch": 3,
+    "FabricWeaveRug": 3,
+    "FabricWeaveWooly": 2,
+    "FabricWeaveZigZag": 7,
+    "FabricWicker": 5,
+    "FabricWool": 3,
+    "Marble": 2,
+    "Tiles": 18,
+    "WoodFine": 15
+   },
+   "test_share": {
+    "Bricks": 0.0969,
+    "CarbonFiber": 0.0078,
+    "CardboardPlain": 0.0271,
+    "CardboardPleated": 0.0233,
+    "CardboardPleatedWrinkled": 0.0078,
+    "CliffDesert": 0.1822,
+    "Cobblestone": 0.1008,
+    "FabricCanvas": 0.0194,
+    "FabricCarpet": 0.0155,
+    "FabricCashmere": 0.0039,
+    "FabricCotton": 0.0078,
+    "FabricCottonBroadCloth": 0.0078,
+    "FabricCottonTwill": 0.0116,
+    "FabricCreasesWrinkles": 0.0039,
+    "FabricDenim": 0.0388,
+    "FabricFleece": 0.0233,
+    "FabricLeather": 0.0078,
+    "FabricLeatherBlack": 0.0078,
+    "FabricLeatherCrocodile": 0.0078,
+    "FabricLinen": 0.0233,
+    "FabricModeledCotton": 0.0078,
+    "FabricModeledDenim": 0.0155,
+    "FabricModeledLinen": 0.0116,
+    "FabricModeledNylon": 0.0155,
+    "FabricModeledPolyester": 0.0039,
+    "FabricModeledWool": 0.0155,
+    "FabricMuslin": 0.0039,
+    "FabricPolyester": 0.0116,
+    "FabricRope": 0.0039,
+    "FabricString": 0.0155,
+    "FabricSuedeFine": 0.0116,
+    "FabricSuedePatchy": 0.0039,
+    "FabricTarpPlastic": 0.0116,
+    "FabricTowel": 0.0194,
+    "FabricWeaveCouch": 0.0116,
+    "FabricWeaveRug": 0.0116,
+    "FabricWeaveWooly": 0.0078,
+    "FabricWeaveZigZag": 0.0271,
+    "FabricWicker": 0.0194,
+    "FabricWool": 0.0116,
+    "Marble": 0.0078,
+    "Tiles": 0.0698,
+    "WoodFine": 0.0581
+   },
+   "quota": {
+    "Bricks": 25,
+    "CarbonFiber": 2,
+    "CardboardPlain": 7,
+    "CardboardPleated": 6,
+    "CardboardPleatedWrinkled": 2,
+    "CliffDesert": 47,
+    "Cobblestone": 26,
+    "FabricCanvas": 5,
+    "FabricCarpet": 4,
+    "FabricCashmere": 1,
+    "FabricCotton": 2,
+    "FabricCottonBroadCloth": 2,
+    "FabricCottonTwill": 3,
+    "FabricCreasesWrinkles": 1,
+    "FabricDenim": 10,
+    "FabricFleece": 6,
+    "FabricLeather": 2,
+    "FabricLeatherBlack": 2,
+    "FabricLeatherCrocodile": 2,
+    "FabricLinen": 6,
+    "FabricModeledCotton": 2,
+    "FabricModeledDenim": 4,
+    "FabricModeledLinen": 3,
+    "FabricModeledNylon": 4,
+    "FabricModeledPolyester": 1,
+    "FabricModeledWool": 4,
+    "FabricMuslin": 1,
+    "FabricPolyester": 3,
+    "FabricRope": 1,
+    "FabricString": 4,
+    "FabricSuedeFine": 3,
+    "FabricSuedePatchy": 1,
+    "FabricTarpPlastic": 3,
+    "FabricTowel": 5,
+    "FabricWeaveCouch": 3,
+    "FabricWeaveRug": 3,
+    "FabricWeaveWooly": 2,
+    "FabricWeaveZigZag": 7,
+    "FabricWicker": 5,
+    "FabricWool": 3,
+    "Marble": 2,
+    "Tiles": 18,
+    "WoodFine": 15
+   }
+  },
+  "cat:background_kind|libero_10": {
+   "test_cases": {
+    "table": 168,
+    "tb": 121
+   },
+   "test_share": {
+    "table": 0.5813,
+    "tb": 0.4187
+   },
+   "quota": {
+    "table": 168,
+    "tb": 121
+   }
+  },
+  "cat:background_kind|libero_goal": {
+   "test_cases": {
+    "table": 158,
+    "tb": 123
+   },
+   "test_share": {
+    "table": 0.5623,
+    "tb": 0.4377
+   },
+   "quota": {
+    "table": 158,
+    "tb": 123
+   }
+  },
+  "cat:background_kind|libero_object": {
+   "test_cases": {
+    "table": 147,
+    "tb": 101
+   },
+   "test_share": {
+    "table": 0.5927,
+    "tb": 0.4073
+   },
+   "quota": {
+    "table": 147,
+    "tb": 101
+   }
+  },
+  "cat:background_kind|libero_spatial": {
+   "test_cases": {
+    "table": 140,
+    "tb": 118
+   },
+   "test_share": {
+    "table": 0.5426,
+    "tb": 0.4574
+   },
+   "quota": {
+    "table": 140,
+    "tb": 118
+   }
+  },
+  "cat:camera_family|libero_10": {
+   "test_cases": {
+    "distance": 77,
+    "orbit": 258,
+    "turn_tilt": 84
+   },
+   "test_share": {
+    "distance": 0.1838,
+    "orbit": 0.6158,
+    "turn_tilt": 0.2005
+   },
+   "quota": {
+    "distance": 77,
+    "orbit": 257,
+    "turn_tilt": 83
+   }
+  },
+  "cat:camera_family|libero_goal": {
+   "test_cases": {
+    "distance": 78,
+    "orbit": 259,
+    "turn_tilt": 71
+   },
+   "test_share": {
+    "distance": 0.1912,
+    "orbit": 0.6348,
+    "turn_tilt": 0.174
+   },
+   "quota": {
+    "distance": 77,
+    "orbit": 257,
+    "turn_tilt": 70
+   }
+  },
+  "cat:camera_family|libero_object": {
+   "test_cases": {
+    "distance": 82,
+    "orbit": 237,
+    "turn_tilt": 77
+   },
+   "test_share": {
+    "distance": 0.2071,
+    "orbit": 0.5985,
+    "turn_tilt": 0.1944
+   },
+   "quota": {
+    "distance": 81,
+    "orbit": 235,
+    "turn_tilt": 77
+   }
+  },
+  "cat:camera_family|libero_spatial": {
+   "test_cases": {
+    "distance": 76,
+    "orbit": 238,
+    "turn_tilt": 62
+   },
+   "test_share": {
+    "distance": 0.2021,
+    "orbit": 0.633,
+    "turn_tilt": 0.1649
+   },
+   "quota": {
+    "distance": 75,
+    "orbit": 237,
+    "turn_tilt": 62
+   }
+  },
+  "cat:layout_kind|libero_10": {
+   "test_cases": {
+    "displacement": 139,
+    "distractor": 173
+   },
+   "test_share": {
+    "displacement": 0.4455,
+    "distractor": 0.5545
+   },
+   "quota": {
+    "displacement": 139,
+    "distractor": 172
+   }
+  },
+  "cat:layout_kind|libero_goal": {
+   "test_cases": {
+    "displacement": 185,
+    "distractor": 240
+   },
+   "test_share": {
+    "displacement": 0.4353,
+    "distractor": 0.5647
+   },
+   "quota": {
+    "displacement": 184,
+    "distractor": 239
+   }
+  },
+  "cat:layout_kind|libero_object": {
+   "test_cases": {
+    "displacement": 195,
+    "distractor": 208
+   },
+   "test_share": {
+    "displacement": 0.4839,
+    "distractor": 0.5161
+   },
+   "quota": {
+    "displacement": 194,
+    "distractor": 207
+   }
+  },
+  "cat:layout_kind|libero_spatial": {
+   "test_cases": {
+    "displacement": 177,
+    "distractor": 208
+   },
+   "test_share": {
+    "displacement": 0.4597,
+    "distractor": 0.5403
+   },
+   "quota": {
+    "displacement": 177,
+    "distractor": 208
+   }
+  },
+  "cat:light_shadow_lights|libero_10": {
+   "test_cases": {
+    "0": 130,
+    "2": 66,
+    "3": 78
+   },
+   "test_share": {
+    "0": 0.4745,
+    "2": 0.2409,
+    "3": 0.2847
+   },
+   "quota": {
+    "0": 129,
+    "2": 66,
+    "3": 78
+   }
+  },
+  "cat:light_shadow_lights|libero_goal": {
+   "test_cases": {
+    "0": 120,
+    "2": 159
+   },
+   "test_share": {
+    "0": 0.4301,
+    "2": 0.5699
+   },
+   "quota": {
+    "0": 120,
+    "2": 158
+   }
+  },
+  "cat:light_shadow_lights|libero_object": {
+   "test_cases": {
+    "0": 127,
+    "2": 170
+   },
+   "test_share": {
+    "0": 0.4276,
+    "2": 0.5724
+   },
+   "quota": {
+    "0": 127,
+    "2": 169
+   }
+  },
+  "cat:light_shadow_lights|libero_spatial": {
+   "test_cases": {
+    "0": 137,
+    "2": 155
+   },
+   "test_share": {
+    "0": 0.4692,
+    "2": 0.5308
+   },
+   "quota": {
+    "0": 137,
+    "2": 154
+   }
+  },
+  "cat:noise_type|libero_10": {
+   "test_cases": {
+    "fog": 89,
+    "gaussian_blur": 89,
+    "glass_blur": 93,
+    "motion_blur": 90,
+    "zoom_blur": 88
+   },
+   "test_share": {
+    "fog": 0.1982,
+    "gaussian_blur": 0.1982,
+    "glass_blur": 0.2071,
+    "motion_blur": 0.2004,
+    "zoom_blur": 0.196
+   },
+   "quota": {
+    "fog": 88,
+    "gaussian_blur": 88,
+    "glass_blur": 92,
+    "motion_blur": 89,
+    "zoom_blur": 88
+   }
+  },
+  "cat:noise_type|libero_goal": {
+   "test_cases": {
+    "fog": 60,
+    "gaussian_blur": 82,
+    "glass_blur": 90,
+    "motion_blur": 80,
+    "zoom_blur": 67
+   },
+   "test_share": {
+    "fog": 0.1583,
+    "gaussian_blur": 0.2164,
+    "glass_blur": 0.2375,
+    "motion_blur": 0.2111,
+    "zoom_blur": 0.1768
+   },
+   "quota": {
+    "fog": 60,
+    "gaussian_blur": 82,
+    "glass_blur": 90,
+    "motion_blur": 80,
+    "zoom_blur": 67
+   }
+  },
+  "cat:noise_type|libero_object": {
+   "test_cases": {
+    "fog": 71,
+    "gaussian_blur": 88,
+    "glass_blur": 96,
+    "motion_blur": 90,
+    "zoom_blur": 77
+   },
+   "test_share": {
+    "fog": 0.1682,
+    "gaussian_blur": 0.2085,
+    "glass_blur": 0.2275,
+    "motion_blur": 0.2133,
+    "zoom_blur": 0.1825
+   },
+   "quota": {
+    "fog": 71,
+    "gaussian_blur": 88,
+    "glass_blur": 96,
+    "motion_blur": 90,
+    "zoom_blur": 77
+   }
+  },
+  "cat:noise_type|libero_spatial": {
+   "test_cases": {
+    "fog": 52,
+    "gaussian_blur": 82,
+    "glass_blur": 85,
+    "motion_blur": 76,
+    "zoom_blur": 56
+   },
+   "test_share": {
+    "fog": 0.1481,
+    "gaussian_blur": 0.2336,
+    "glass_blur": 0.2422,
+    "motion_blur": 0.2165,
+    "zoom_blur": 0.1595
+   },
+   "quota": {
+    "fog": 52,
+    "gaussian_blur": 82,
+    "glass_blur": 85,
+    "motion_blur": 76,
+    "zoom_blur": 56
+   }
+  }
+ }
+}

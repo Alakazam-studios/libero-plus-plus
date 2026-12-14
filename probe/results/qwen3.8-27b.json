@@ -1,0 +1,187 @@
+{
+ "_doc": "Memorisation probe of one language model (LIBERO-Plus-Plus paper, Appendix B and Table VIII). Each item gives the first half of a LIBERO-Plus language test instruction or of an unpublished control paraphrase of the same task; rates are fractions of items; intervals are 95 %, from a bootstrap over the 40 base tasks. Written by probe.py read; holds counts, rates, intervals and digests only, no instruction text.",
+ "items_sha256": "c64ce735389c7ee86bd1fe11244b82f22ad29c4787705b1dfddcb94f88b05f85",
+ "listing_sha256": "21048ab2ce3d98c9e88980da46603ec0d4fa323f5674c7538b9c411dead94dbb",
+ "min_k_fraction": 0.2,
+ "models": {
+  "qwen3.8-27b": {
+   "access": "OpenRouter qwen/qwen3.8-27b, DeepInfra bf16, reasoning off",
+   "answers": {
+    "control": {
+     "empty": 4,
+     "multiline": 1
+    },
+    "test": {
+     "empty": 0,
+     "multiline": 0
+    }
+   },
+   "completions_made_by": {
+    "backend": "openrouter",
+    "model": "qwen/qwen3.8-27b",
+    "prompt_id": "PC",
+    "prompt_sha256": "00d3a15ebfc3946f702fbc6c1c0d476f3bfb48abd8f47fcf2709c8bce187bca7",
+    "revision": "qwen/qwen3.8-27b via OpenRouter, provider DeepInfra (bf16), allow_fallbacks false, temperature 0, reasoning {\"enabled\":false}, extra {}, max_tokens 128",
+    "run": 0
+   },
+   "exact": {
+    "B": 10000,
+    "control": 0.0,
+    "difference": 0.0019880715705765406,
+    "draws_kept": 10000,
+    "hi": 0.005372733378106112,
+    "lo": 0.0,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": 0.0019880715705765406
+   },
+   "exact_without_public_tails": {
+    "B": 10000,
+    "control": 0.0,
+    "difference": 0.002126151665485471,
+    "draws_kept": 10000,
+    "hi": 0.005747126436781609,
+    "items": {
+     "control": 765,
+     "test": 1411
+    },
+    "lo": 0.0,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": 0.002126151665485471
+   },
+   "inputs": {
+    "q27-PC.jsonl": "3d1fd277d213b04f6ac7bdbf612dfe0be335fb0a545d9fc34ec8aea3c1f0a7f3",
+    "q27-PL.jsonl": "36dc2fc23af981e9c5e276504265a7eff32f11a9213ed5bb090484b56096e8fc"
+   },
+   "listing": {
+    "control_exact": 0,
+    "control_near": 0,
+    "control_texts": 66,
+    "listed": 3,
+    "tasks": [
+     {
+      "control_exact": 0,
+      "control_near": 0,
+      "control_texts": 20,
+      "listed": 1,
+      "test_exact": 0,
+      "test_near": 1,
+      "test_texts": 28
+     },
+     {
+      "control_exact": 0,
+      "control_near": 0,
+      "control_texts": 22,
+      "listed": 1,
+      "test_exact": 0,
+      "test_near": 0,
+      "test_texts": 36
+     },
+     {
+      "control_exact": 0,
+      "control_near": 0,
+      "control_texts": 24,
+      "listed": 1,
+      "test_exact": 0,
+      "test_near": 0,
+      "test_texts": 46
+     }
+    ],
+    "test_exact": 0,
+    "test_near": 1,
+    "test_texts": 110
+   },
+   "listing_made_by": {
+    "backend": "openrouter",
+    "model": "qwen/qwen3.8-27b",
+    "prompt_id": "PL",
+    "prompt_sha256": "68d0b1f6c3a07978a4cfa253b2c9ec534c5caa16671fd48ecf1cf7d818361c74",
+    "revision": "qwen/qwen3.8-27b via OpenRouter, provider DeepInfra (bf16), allow_fallbacks false, temperature 0, reasoning {\"enabled\":false}, extra {}, max_tokens 1024",
+    "run": 0
+   },
+   "memorization_suspected": false,
+   "near": {
+    "B": 10000,
+    "control": 0.002564102564102564,
+    "difference": 0.010027017382882194,
+    "draws_kept": 10000,
+    "hi": 0.018467250701526248,
+    "lo": 0.0028851550902004395,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": 0.012591119946984758
+   }
+  }
+ },
+ "near_max_edit_ratio": 0.2,
+ "openrouter": {
+  "calls": {
+   "PC": {
+    "calls": 2289,
+    "completion_tokens": 12272,
+    "cost_usd": 0.042962,
+    "finish_reason": {
+     "stop": 2289
+    },
+    "model_reported": {
+     "qwen/qwen3.8-27b": 2289
+    },
+    "prompt_tokens": 135909,
+    "provider_reported": {
+     "DeepInfra": 2289
+    },
+    "reasoning_tokens": 0,
+    "rows_with_reasoning_text": 0
+   },
+   "PL": {
+    "calls": 3,
+    "completion_tokens": 47,
+    "cost_usd": 0.000116,
+    "finish_reason": {
+     "stop": 3
+    },
+    "model_reported": {
+     "qwen/qwen3.8-27b": 3
+    },
+    "prompt_tokens": 197,
+    "provider_reported": {
+     "DeepInfra": 3
+    },
+    "reasoning_tokens": 0,
+    "rows_with_reasoning_text": 0
+   }
+  },
+  "date_utc": "2026-11-07",
+  "deviations": [],
+  "min_k": "not computed: the OpenRouter chat API returns log-probabilities of generated tokens only, never of the prompt, so Min-K% of a given text cannot be read",
+  "model_slug": "qwen/qwen3.8-27b",
+  "probe_py": "probe.py of this repository (same items and statistics), items sha256 c64ce735389c7ee86bd1fe11244b82f22ad29c4787705b1dfddcb94f88b05f85",
+  "provider_requested": "DeepInfra",
+  "quantization": "bf16",
+  "request": {
+   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+   "max_tokens": {
+    "PC": 128,
+    "PL": 1024
+   },
+   "messages": "system = prompts.PROBE_PROMPTS[PC|PL], user = item text",
+   "provider": {
+    "allow_fallbacks": false,
+    "order": [
+     "DeepInfra"
+    ]
+   },
+   "reasoning": {
+    "enabled": false
+   },
+   "temperature": 0,
+   "usage": {
+    "include": true
+   }
+  },
+  "total_cost_usd": 0.043078,
+  "total_tokens": 148425
+ },
+ "rule": "memorization suspected when the exact-completion difference (test - control) has lo > 0"
+}

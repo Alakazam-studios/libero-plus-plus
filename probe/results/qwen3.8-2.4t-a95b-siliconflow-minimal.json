@@ -1,0 +1,189 @@
+{
+ "_doc": "Memorisation probe of one language model (LIBERO-Plus-Plus paper, Appendix B and Table VIII). Each item gives the first half of a LIBERO-Plus language test instruction or of an unpublished control paraphrase of the same task; rates are fractions of items; intervals are 95 %, from a bootstrap over the 40 base tasks. Written by probe.py read; holds counts, rates, intervals and digests only, no instruction text.",
+ "items_sha256": "c64ce735389c7ee86bd1fe11244b82f22ad29c4787705b1dfddcb94f88b05f85",
+ "listing_sha256": "21048ab2ce3d98c9e88980da46603ec0d4fa323f5674c7538b9c411dead94dbb",
+ "min_k_fraction": 0.2,
+ "models": {
+  "qwen3.8-2.4t-a95b": {
+   "access": "OpenRouter qwen/qwen3.8-2.4t-a95b, SiliconFlow fp8, reasoning minimal",
+   "answers": {
+    "control": {
+     "empty": 2,
+     "multiline": 6
+    },
+    "test": {
+     "empty": 0,
+     "multiline": 6
+    }
+   },
+   "completions_made_by": {
+    "backend": "openrouter",
+    "model": "qwen/qwen3.8-2.4t-a95b",
+    "prompt_id": "PC",
+    "prompt_sha256": "00d3a15ebfc3946f702fbc6c1c0d476f3bfb48abd8f47fcf2709c8bce187bca7",
+    "revision": "qwen/qwen3.8-2.4t-a95b via OpenRouter, provider SiliconFlow (fp8), allow_fallbacks false, temperature 0, reasoning {\"effort\":\"minimal\"}, extra {}, max_tokens 4096",
+    "run": 0
+   },
+   "exact": {
+    "B": 10000,
+    "control": 0.002564102564102564,
+    "difference": 0.004725493194678085,
+    "draws_kept": 10000,
+    "hi": 0.010915264676326624,
+    "lo": -0.0010447355774253538,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": 0.00728959575878065
+   },
+   "exact_without_public_tails": {
+    "B": 10000,
+    "control": 0.00130718954248366,
+    "difference": 0.002236396566658792,
+    "draws_kept": 10000,
+    "hi": 0.006796366310607094,
+    "items": {
+     "control": 765,
+     "test": 1411
+    },
+    "lo": -0.0021062975305477225,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": 0.003543586109142452
+   },
+   "inputs": {
+    "q24-PC.jsonl": "ff7a18882e33cea070000275362132490dec13ea20ad67012e1ac33771dffd0d",
+    "q24-PL.jsonl": "6b1d05533aaf3b2f3c4dc90cde020f937f56a099c050bb1b5d01c5ffcd5e69b8"
+   },
+   "listing": {
+    "control_exact": 0,
+    "control_near": 0,
+    "control_texts": 66,
+    "listed": 4,
+    "tasks": [
+     {
+      "control_exact": 0,
+      "control_near": 0,
+      "control_texts": 20,
+      "listed": 2,
+      "test_exact": 0,
+      "test_near": 0,
+      "test_texts": 28
+     },
+     {
+      "control_exact": 0,
+      "control_near": 0,
+      "control_texts": 22,
+      "listed": 1,
+      "test_exact": 0,
+      "test_near": 0,
+      "test_texts": 36
+     },
+     {
+      "control_exact": 0,
+      "control_near": 0,
+      "control_texts": 24,
+      "listed": 1,
+      "test_exact": 0,
+      "test_near": 0,
+      "test_texts": 46
+     }
+    ],
+    "test_exact": 0,
+    "test_near": 0,
+    "test_texts": 110
+   },
+   "listing_made_by": {
+    "backend": "openrouter",
+    "model": "qwen/qwen3.8-2.4t-a95b",
+    "prompt_id": "PL",
+    "prompt_sha256": "68d0b1f6c3a07978a4cfa253b2c9ec534c5caa16671fd48ecf1cf7d818361c74",
+    "revision": "qwen/qwen3.8-2.4t-a95b via OpenRouter, provider SiliconFlow (fp8), allow_fallbacks false, temperature 0, reasoning {\"effort\":\"minimal\"}, extra {}, max_tokens 8192",
+    "run": 0
+   },
+   "memorization_suspected": false,
+   "near": {
+    "B": 10000,
+    "control": 0.010256410256410256,
+    "difference": 0.012275067543457205,
+    "draws_kept": 10000,
+    "hi": 0.025114795849543244,
+    "lo": 0.0014753976116668246,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": 0.02253147779986746
+   }
+  }
+ },
+ "near_max_edit_ratio": 0.2,
+ "openrouter": {
+  "calls": {
+   "PC": {
+    "calls": 2289,
+    "completion_tokens": 628352,
+    "cost_usd": 4.110284,
+    "finish_reason": {
+     "stop": 2289
+    },
+    "model_reported": {
+     "qwen/qwen3.8-2.4t-a95b": 2289
+    },
+    "prompt_tokens": 190845,
+    "provider_reported": {
+     "SiliconFlow": 2289
+    },
+    "reasoning_tokens": 607398,
+    "rows_with_reasoning_text": 2289
+   },
+   "PL": {
+    "calls": 3,
+    "completion_tokens": 884,
+    "cost_usd": 0.005784,
+    "finish_reason": {
+     "stop": 3
+    },
+    "model_reported": {
+     "qwen/qwen3.8-2.4t-a95b": 3
+    },
+    "prompt_tokens": 269,
+    "provider_reported": {
+     "SiliconFlow": 3
+    },
+    "reasoning_tokens": 675,
+    "rows_with_reasoning_text": 3
+   }
+  },
+  "date_utc": "2026-11-07",
+  "deviations": [
+   "reasoning ON at effort minimal: the endpoint refused reasoning off with HTTP 400 \"Reasoning is mandatory for this endpoint and cannot be disabled.\" for reasoning {enabled:false}, {effort:none}, {max_tokens:0} and chat_template_kwargs {enable_thinking:false}; the provider was kept (no switch). Scored text is the message content only, never the reasoning trace; max_tokens raised so the answer fits after reasoning."
+  ],
+  "min_k": "not computed: the OpenRouter chat API returns log-probabilities of generated tokens only, never of the prompt, so Min-K% of a given text cannot be read",
+  "model_slug": "qwen/qwen3.8-2.4t-a95b",
+  "probe_py": "probe.py of this repository (same items and statistics), items sha256 c64ce735389c7ee86bd1fe11244b82f22ad29c4787705b1dfddcb94f88b05f85",
+  "provider_requested": "SiliconFlow",
+  "quantization": "fp8 (endpoint tag siliconflow/fp8)",
+  "request": {
+   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+   "max_tokens": {
+    "PC": 4096,
+    "PL": 8192
+   },
+   "messages": "system = prompts.PROBE_PROMPTS[PC|PL], user = item text",
+   "provider": {
+    "allow_fallbacks": false,
+    "order": [
+     "SiliconFlow"
+    ]
+   },
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": 0,
+   "usage": {
+    "include": true
+   }
+  },
+  "total_cost_usd": 4.116068,
+  "total_tokens": 820350
+ },
+ "rule": "memorization suspected when the exact-completion difference (test - control) has lo > 0"
+}

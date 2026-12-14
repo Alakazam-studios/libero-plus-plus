@@ -1,0 +1,46 @@
+{
+ "_doc": "The rewrite tables of rewriter/. rewrites_canonical_sha256 is the sha256 of the 'rewrites' object serialised with sorted keys, no spaces and UTF-8 (json.dumps(r, sort_keys=True, ensure_ascii=False, separators=(',', ':'))); it does not depend on the file's _doc or layout. source_table_sha256 is the sha256 of the file the evaluation passes read, which held the same rewrites under an older _doc.",
+ "system_prompt_sha256": "b572e82c2677a6b4a4400dc2302fe127d9c549f8d76f3333be60b0fdb1ce9a94",
+ "tables": [
+  {
+   "file": "table-gpt6-astra-libero-plus.json",
+   "set": "LIBERO-Plus test set (10,030 cases)",
+   "cases": 10030,
+   "rewriter": "GPT-6 Astra, OpenAI (ChatGPT), default settings",
+   "rewrites_canonical_sha256": "47c806c330cab681e17780dba413a4e3253dbf36820ab5987c99e5204e1b0b63",
+   "source_table_sha256": "054af6422da1b8e8d40d637c228ae2e329376e99775ba4d8000246b1d97d15cc"
+  },
+  {
+   "file": "table-gpt6-astra-libero-plus-plus.json",
+   "set": "LIBERO-Plus-Plus (10,000 cases)",
+   "cases": 10000,
+   "rewriter": "GPT-6 Astra, OpenAI (ChatGPT), default settings",
+   "rewrites_canonical_sha256": "20c34728d1f2420cba2ea7010cf2d71c5d87d901127fac4b8d8b8897558ec1b3",
+   "source_table_sha256": "3dc2686a101dd8f1a4ec6d59eb841d62117ccedd4be159ee3b0e6c61589bde38"
+  },
+  {
+   "file": "table-qwen38-libero-plus.json",
+   "set": "LIBERO-Plus test set (10,030 cases)",
+   "cases": 10030,
+   "rewriter": "Qwen3.8-2.4T-A95B (qwen/qwen3.8-2.4t-a95b-20260812) through OpenRouter, provider Alibaba, no fallbacks, reasoning effort xhigh, model-default sampling, seed 0, max_tokens 16384",
+   "rewrites_canonical_sha256": "9718f50d45cd7abb7cac9b15ce6f88142c7b39085a46e3e60c03dc150d4df9bf",
+   "source_table_sha256": "1c1291eefd71b86a5ba5cb5f7ffb8fb999020f075d7be19c861f1c52a49f6b07"
+  },
+  {
+   "file": "table-qwen38-libero-plus-plus.json",
+   "set": "LIBERO-Plus-Plus (10,000 cases)",
+   "cases": 10000,
+   "rewriter": "Qwen3.8-2.4T-A95B (qwen/qwen3.8-2.4t-a95b-20260812) through OpenRouter, provider Alibaba, no fallbacks, reasoning effort xhigh, model-default sampling, seed 0, max_tokens 16384",
+   "rewrites_canonical_sha256": "3ab7cfa577b3047958167b4f77f990eef9327a9aec726027046a81b5c2c99eaf",
+   "source_table_sha256": "3c890fcd0ef10f289c791443833be708a1b89cf17b2549ef47cb6258ea5b178d"
+  },
+  {
+   "file": "table-qwen35-9b-libero-plus.json",
+   "set": "LIBERO-Plus test set (10,030 cases)",
+   "cases": 10030,
+   "rewriter": "Qwen3.5-9B (Qwen/Qwen3.5-9B, revision c202236235762e1c871ad0ccb60c8ee5ba337b9a), local weights in bf16, thinking off, greedy (temperature 0), at most 64 new tokens",
+   "rewrites_canonical_sha256": "1da62ee173c72d6dd33fe9ad08815b1a973dbb615c5f1f99c713f2e91bacb804",
+   "source_table_sha256": "4105210ecadda31443291b2f3915b157d44a2f869479f03e76b1392b07a2ca0c"
+  }
+ ]
+}

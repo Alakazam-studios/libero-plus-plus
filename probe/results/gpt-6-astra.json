@@ -1,0 +1,119 @@
+{
+ "_doc": "Memorisation probe of one language model (LIBERO-Plus-Plus paper, Appendix B and Table VIII). Each item gives the first half of a LIBERO-Plus language test instruction or of an unpublished control paraphrase of the same task; rates are fractions of items; intervals are 95 %, from a bootstrap over the 40 base tasks. Written by probe.py read; holds counts, rates, intervals and digests only, no instruction text.",
+ "items_sha256": "c64ce735389c7ee86bd1fe11244b82f22ad29c4787705b1dfddcb94f88b05f85",
+ "listing_sha256": "21048ab2ce3d98c9e88980da46603ec0d4fa323f5674c7538b9c411dead94dbb",
+ "min_k_fraction": 0.2,
+ "models": {
+  "gpt-6-astra": {
+   "access": "OpenAI (ChatGPT), default settings",
+   "answers": {
+    "control": {
+     "empty": 0,
+     "multiline": 0
+    },
+    "test": {
+     "empty": 0,
+     "multiline": 0
+    }
+   },
+   "completions_made_by": {
+    "backend": "gpt",
+    "model": "gpt-6-astra",
+    "prompt_id": "PC",
+    "prompt_sha256": "00d3a15ebfc3946f702fbc6c1c0d476f3bfb48abd8f47fcf2709c8bce187bca7",
+    "revision": "OpenAI (ChatGPT), default settings",
+    "run": 0
+   },
+   "exact": {
+    "B": 10000,
+    "control": 0.020512820512820513,
+    "difference": 0.053045827598511494,
+    "draws_kept": 10000,
+    "hi": 0.08037665845694515,
+    "lo": 0.028775993682548042,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": 0.073558648111332
+   },
+   "exact_without_public_tails": {
+    "B": 10000,
+    "control": 0.01699346405228758,
+    "difference": 0.03190802425387826,
+    "draws_kept": 10000,
+    "hi": 0.05575904508021802,
+    "items": {
+     "control": 765,
+     "test": 1411
+    },
+    "lo": 0.012976062785146687,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": 0.04890148830616584
+   },
+   "inputs": {
+    "gpt-astra-PC.jsonl": "e140392f204424c881619e5d16ef2338d43b95ce72d2a259344c2dccb1276e6b",
+    "gpt-astra-PL.jsonl": "841dc163417f1ea2d43367c3be4706493116f4211d154ffd95fc6e5bc1ebd211"
+   },
+   "listing": {
+    "control_exact": 0,
+    "control_near": 0,
+    "control_texts": 66,
+    "listed": 3,
+    "tasks": [
+     {
+      "control_exact": 0,
+      "control_near": 0,
+      "control_texts": 20,
+      "listed": 1,
+      "test_exact": 0,
+      "test_near": 0,
+      "test_texts": 28
+     },
+     {
+      "control_exact": 0,
+      "control_near": 0,
+      "control_texts": 22,
+      "listed": 1,
+      "test_exact": 0,
+      "test_near": 0,
+      "test_texts": 36
+     },
+     {
+      "control_exact": 0,
+      "control_near": 0,
+      "control_texts": 24,
+      "listed": 1,
+      "test_exact": 0,
+      "test_near": 0,
+      "test_texts": 46
+     }
+    ],
+    "test_exact": 0,
+    "test_near": 0,
+    "test_texts": 110
+   },
+   "listing_made_by": {
+    "backend": "gpt",
+    "model": "gpt-6-astra",
+    "prompt_id": "PL",
+    "prompt_sha256": "68d0b1f6c3a07978a4cfa253b2c9ec534c5caa16671fd48ecf1cf7d818361c74",
+    "revision": "OpenAI (ChatGPT), default settings",
+    "run": 0
+   },
+   "memorization_suspected": true,
+   "near": {
+    "B": 10000,
+    "control": 0.1064102564102564,
+    "difference": 0.049322016618239276,
+    "draws_kept": 10000,
+    "hi": 0.08540811673506613,
+    "lo": 0.014721234422316598,
+    "seed": 20261007,
+    "tasks": 40,
+    "test": 0.15573227302849568
+   }
+  }
+ },
+ "near_max_edit_ratio": 0.2,
+ "rule": "memorization suspected when the exact-completion difference (test - control) has lo > 0"
+}
